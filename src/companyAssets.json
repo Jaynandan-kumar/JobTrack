@@ -1,0 +1,1880 @@
+{
+  "Swiggy": {
+    "logo": "/logos/swiggy.svg",
+    "url": "https://careers.swiggy.com/",
+    "kind": "career"
+  },
+  "Blinkit": {
+    "logo": "/logos/blinkit.png",
+    "url": "https://blinkit.com/careers/jobs",
+    "kind": "career"
+  },
+  "BrowserStack": {
+    "logo": "/logos/browserstack.png",
+    "url": "https://www.browserstack.com/careers",
+    "kind": "career"
+  },
+  "Zoho": {
+    "logo": "/logos/zoho.svg",
+    "url": "https://www.zoho.com/careers/",
+    "kind": "career"
+  },
+  "Freshworks": {
+    "logo": "/logos/freshworks.png",
+    "url": "https://www.freshworks.com/company/careers/",
+    "kind": "career"
+  },
+  "Meesho": {
+    "logo": "/logos/meesho.png",
+    "url": "https://www.meesho.io/jobs",
+    "kind": "career"
+  },
+  "Flipkart": {
+    "logo": "/logos/flipkart.png",
+    "url": "https://www.flipkartcareers.com/",
+    "kind": "career"
+  },
+  "Zepto": {
+    "logo": "/logos/zepto.png",
+    "url": "https://www.zepto.com/s/careers",
+    "kind": "career"
+  },
+  "Mindtickle": {
+    "logo": "/logos/mindtickle.png",
+    "url": "https://jobs.lever.co/mindtickle",
+    "kind": "career"
+  },
+  "OYO": {
+    "logo": "/logos/oyo.svg",
+    "url": "https://www.oyorooms.com/careers/",
+    "kind": "career"
+  },
+  "Druva": {
+    "logo": "/logos/druva.png",
+    "url": "https://www.druva.com/why-druva/explore/careers",
+    "kind": "career"
+  },
+  "Chargebee": {
+    "logo": "/logos/chargebee.png",
+    "url": "https://www.chargebee.com/company/careers/",
+    "kind": "career"
+  },
+  "Postman": {
+    "logo": "/logos/postman.svg",
+    "url": "https://www.postman.com/company/careers/",
+    "kind": "career"
+  },
+  "Unacademy": {
+    "logo": "/logos/unacademy.svg",
+    "url": "https://unacademy.com/careers",
+    "kind": "career"
+  },
+  "Icertis": {
+    "logo": "/logos/icertis.png",
+    "url": "https://www.icertis.com/company/careers/",
+    "kind": "career"
+  },
+  "InMobi": {
+    "logo": "/logos/inmobi.png",
+    "url": "https://www.inmobi.com/company/careers/",
+    "kind": "career"
+  },
+  "CRED": {
+    "logo": "/logos/cred.png",
+    "url": "https://careers.cred.club/",
+    "kind": "career"
+  },
+  "MakeMyTrip": {
+    "logo": "/logos/makemytrip.png",
+    "url": "https://careers.makemytrip.com/",
+    "kind": "career"
+  },
+  "Urban Company": {
+    "logo": "/logos/urbancompany.ico",
+    "url": "https://careers.urbancompany.com/",
+    "kind": "career"
+  },
+  "Zomato": {
+    "logo": "/logos/zomato.svg",
+    "url": "https://www.zomato.com/careers",
+    "kind": "career"
+  },
+  "Groww": {
+    "logo": "/logos/groww.png",
+    "url": "https://groww.in/careers",
+    "kind": "career"
+  },
+  "Delhivery": {
+    "logo": "/logos/delhivery.png",
+    "url": "https://www.delhivery.com/careers",
+    "kind": "career"
+  },
+  "Nykaa": {
+    "logo": "/logos/nykaa.png",
+    "url": "https://www.nykaa.com/careers",
+    "kind": "career"
+  },
+  "Microsoft": {
+    "logo": "/logos/microsoft.png",
+    "url": "https://careers.microsoft.com/",
+    "kind": "career"
+  },
+  "InCred": {
+    "logo": "/logos/incred.png",
+    "url": "https://incred.com/Career-Page/",
+    "kind": "career"
+  },
+  "Whatfix": {
+    "logo": "/logos/whatfix.png",
+    "url": "https://whatfix.com/careers/",
+    "kind": "career"
+  },
+  "Info Edge": {
+    "logo": "",
+    "url": "http://careers.infoedge.com/",
+    "kind": "career"
+  },
+  "Ola": {
+    "logo": "/logos/ola.ico",
+    "url": "https://ola-desktop-magento-80a.corp.olacabs.com/careers",
+    "kind": "career"
+  },
+  "Apple": {
+    "logo": "/logos/apple.svg",
+    "url": "https://www.apple.com/careers/us/",
+    "kind": "career"
+  },
+  "Adobe": {
+    "logo": "/logos/adobe.png",
+    "url": "https://careers.adobe.com/",
+    "kind": "career"
+  },
+  "SAP": {
+    "logo": "/logos/sap.svg",
+    "url": "https://jobs.sap.com/",
+    "kind": "career"
+  },
+  "Cisco": {
+    "logo": "/logos/cisco.svg",
+    "url": "https://jobs.cisco.com/",
+    "kind": "career"
+  },
+  "Atlassian": {
+    "logo": "/logos/atlassian.svg",
+    "url": "https://www.atlassian.com/company/careers",
+    "kind": "career"
+  },
+  "Google": {
+    "logo": "/logos/google.svg",
+    "url": "https://www.google.com/about/careers/applications/",
+    "kind": "career"
+  },
+  "Salesforce": {
+    "logo": "/logos/salesforce.png",
+    "url": "https://careers.salesforce.com/",
+    "kind": "career"
+  },
+  "Intel": {
+    "logo": "/logos/intel.svg",
+    "url": "https://www.intel.com/content/www/us/en/jobs/jobs-at-intel.html",
+    "kind": "career"
+  },
+  "Dell": {
+    "logo": "/logos/dell.svg",
+    "url": "https://jobs.dell.com/",
+    "kind": "career"
+  },
+  "Qualcomm": {
+    "logo": "/logos/qualcomm.svg",
+    "url": "https://www.qualcomm.com/company/careers",
+    "kind": "career"
+  },
+  "ServiceNow": {
+    "logo": "/logos/servicenow.png",
+    "url": "https://careers.servicenow.com/",
+    "kind": "career"
+  },
+  "NVIDIA": {
+    "logo": "/logos/nvidia.svg",
+    "url": "https://www.nvidia.com/en-in/archive/careers-old/",
+    "kind": "career"
+  },
+  "PayPal": {
+    "logo": "/logos/paypal.svg",
+    "url": "https://careers.pypl.com/",
+    "kind": "career"
+  },
+  "Oracle": {
+    "logo": "/logos/oracle.png",
+    "url": "https://www.oracle.com/careers/",
+    "kind": "career"
+  },
+  "VMware / Broadcom": {
+    "logo": "/logos/vmwarebroadcom.png",
+    "url": "https://www.broadcom.com/company/careers",
+    "kind": "career"
+  },
+  "Meta": {
+    "logo": "/logos/meta.svg",
+    "url": "https://www.metacareers.com/",
+    "kind": "career"
+  },
+  "Gupshup": {
+    "logo": "/logos/gupshup.png",
+    "url": "https://www.gupshup.ai/careers",
+    "kind": "career"
+  },
+  "Wipro": {
+    "logo": "/logos/wipro.svg",
+    "url": "https://careers.wipro.com/",
+    "kind": "career"
+  },
+  "Workday": {
+    "logo": "/logos/workday.png",
+    "url": "https://www.workday.com/en-us/company/careers/overview.html",
+    "kind": "career"
+  },
+  "TCS": {
+    "logo": "/logos/tcs.svg",
+    "url": "https://www.tcs.com/careers/india",
+    "kind": "career"
+  },
+  "Infosys": {
+    "logo": "/logos/infosys.svg",
+    "url": "https://www.infosys.com/careers/",
+    "kind": "career"
+  },
+  "Accenture": {
+    "logo": "/logos/accenture.svg",
+    "url": "https://www.accenture.com/us-en/careers",
+    "kind": "career"
+  },
+  "Amazon": {
+    "logo": "/logos/amazon.png",
+    "url": "https://www.amazon.jobs/en/locations/india",
+    "kind": "career"
+  },
+  "Cognizant": {
+    "logo": "/logos/cognizant.png",
+    "url": "https://careers.cognizant.com/",
+    "kind": "career"
+  },
+  "Dream Sports": {
+    "logo": "/logos/dreamsports.png",
+    "url": "https://www.dreamsports.group/careers",
+    "kind": "career"
+  },
+  "Deloitte": {
+    "logo": "/logos/deloitte.png",
+    "url": "https://www.deloitte.com/in/en/careers/explore-your-fit/students/terms-disclaimers-recruitment-process.html",
+    "kind": "career"
+  },
+  "JPMorgan Chase": {
+    "logo": "/logos/jpmorganchase.png",
+    "url": "https://careers.jpmorgan.com/",
+    "kind": "career"
+  },
+  "Capgemini": {
+    "logo": "/logos/capgemini.png",
+    "url": "https://www.capgemini.com/careers/",
+    "kind": "career"
+  },
+  "IBM": {
+    "logo": "/logos/ibm.png",
+    "url": "https://www.ibm.com/careers",
+    "kind": "career"
+  },
+  "Thoughtworks": {
+    "logo": "/logos/thoughtworks.png",
+    "url": "https://www.thoughtworks.com/careers",
+    "kind": "career"
+  },
+  "HCLTech": {
+    "logo": "/logos/hcltech.ico",
+    "url": "https://www.hcltech.com/",
+    "kind": "career"
+  },
+  "Walmart Global Tech": {
+    "logo": "/logos/walmartglobaltech.png",
+    "url": "https://careers.walmart.com/technology",
+    "kind": "career"
+  },
+  "Paytm": {
+    "logo": "/logos/paytm.svg",
+    "url": "https://paytm.com/careers/",
+    "kind": "career"
+  },
+  "PhonePe": {
+    "logo": "/logos/phonepe.svg",
+    "url": "https://www.phonepe.com/careers/job-openings/",
+    "kind": "career"
+  },
+  "Morgan Stanley": {
+    "logo": "/logos/morganstanley.png",
+    "url": "https://www.morganstanley.com/people",
+    "kind": "career"
+  },
+  "Razorpay": {
+    "logo": "/logos/razorpay.svg",
+    "url": "https://razorpay.com/careers/",
+    "kind": "career"
+  },
+  "BharatPe": {
+    "logo": "/logos/bharatpe.png",
+    "url": "https://bharatpe.com/career",
+    "kind": "career"
+  },
+  "Adyen": {
+    "logo": "/logos/adyen.svg",
+    "url": "https://careers.adyen.com/",
+    "kind": "career"
+  },
+  "MobiKwik": {
+    "logo": "/logos/mobikwik.png",
+    "url": "https://www.mobikwik.com/careers",
+    "kind": "career"
+  },
+  "Cashfree Payments": {
+    "logo": "/logos/cashfreepayments.png",
+    "url": "https://www.cashfree.com/careers/",
+    "kind": "career"
+  },
+  "Uber": {
+    "logo": "/logos/uber.svg",
+    "url": "https://www.uber.com/us/en/careers/",
+    "kind": "career"
+  },
+  "Juspay": {
+    "logo": "/logos/juspay.png",
+    "url": "https://juspay.io/careers",
+    "kind": "career"
+  },
+  "Worldline": {
+    "logo": "/logos/worldline.png",
+    "url": "https://careers.worldline.com/",
+    "kind": "career"
+  },
+  "Mastercard": {
+    "logo": "/logos/mastercard.svg",
+    "url": "https://careers.mastercard.com/",
+    "kind": "career"
+  },
+  "Pine Labs": {
+    "logo": "/logos/pinelabs.png",
+    "url": "https://www.pinelabs.com/careers",
+    "kind": "career"
+  },
+  "Intuit": {
+    "logo": "/logos/intuit.svg",
+    "url": "https://www.intuit.com/careers/",
+    "kind": "career"
+  },
+  "Visa": {
+    "logo": "/logos/visa.svg",
+    "url": "https://corporate.visa.com/en/careers.html",
+    "kind": "career"
+  },
+  "Global Payments": {
+    "logo": "",
+    "url": "https://www.globalpayments.com/careers",
+    "kind": "career"
+  },
+  "Goldman Sachs": {
+    "logo": "/logos/goldmansachs.svg",
+    "url": "https://www.goldmansachs.com/careers",
+    "kind": "career"
+  },
+  "Nium": {
+    "logo": "/logos/nium.png",
+    "url": "https://www.nium.com/careers",
+    "kind": "career"
+  },
+  "Setu": {
+    "logo": "/logos/setu.png",
+    "url": "https://setu.co/careers",
+    "kind": "career"
+  },
+  "Stripe": {
+    "logo": "/logos/stripe.svg",
+    "url": "https://stripe.com/in/careers",
+    "kind": "career"
+  },
+  "Rupifi": {
+    "logo": "/logos/rupifi.png",
+    "url": "https://rupifi.com/careers",
+    "kind": "career"
+  },
+  "Jupiter": {
+    "logo": "/logos/jupiter.png",
+    "url": "https://jupiter.money/careers",
+    "kind": "career"
+  },
+  "Open": {
+    "logo": "/logos/open.png",
+    "url": "https://open.money/careers",
+    "kind": "career"
+  },
+  "American Express": {
+    "logo": "/logos/americanexpress.svg",
+    "url": "https://www.americanexpress.com/en-us/careers/",
+    "kind": "career"
+  },
+  "Zeta": {
+    "logo": "/logos/zeta.png",
+    "url": "https://www.zeta.tech/in/careers/work-with-us?department=AllDepartments",
+    "kind": "career"
+  },
+  "Wise": {
+    "logo": "/logos/wise.svg",
+    "url": "https://wise.jobs/jobs",
+    "kind": "career"
+  },
+  "Slice": {
+    "logo": "/logos/slice.ico",
+    "url": "https://slice.bank.in/careers",
+    "kind": "career"
+  },
+  "M2P Fintech": {
+    "logo": "/logos/m2pfintech.ico",
+    "url": "https://careers.m2pfintech.com/",
+    "kind": "career"
+  },
+  "Yubi": {
+    "logo": "/logos/yubi.png",
+    "url": "https://www.go-yubi.com/careers/",
+    "kind": "career"
+  },
+  "PayU": {
+    "logo": "/logos/payu.png",
+    "url": "https://corporate.payu.com/careers/",
+    "kind": "career"
+  },
+  "BillDesk": {
+    "logo": "/logos/billdesk.png",
+    "url": "https://www.billdesk.com/web/",
+    "kind": "website"
+  },
+  "CCAvenue": {
+    "logo": "/logos/ccavenue.png",
+    "url": "https://dashboard.ccavenue.com/web/contactUs.do?command=navigateContactUs",
+    "kind": "career"
+  },
+  "Hasura": {
+    "logo": "/logos/hasura.svg",
+    "url": "https://hasura.io/careers",
+    "kind": "career"
+  },
+  "Tally Solutions": {
+    "logo": "/logos/tallysolutions.png",
+    "url": "https://tallysolutions.com/careers/",
+    "kind": "career"
+  },
+  "FIS": {
+    "logo": "/logos/fis.png",
+    "url": "https://careers.fisglobal.com/us/en",
+    "kind": "career"
+  },
+  "LeadSquared": {
+    "logo": "/logos/leadsquared.png",
+    "url": "https://www.leadsquared.com/careers/",
+    "kind": "career"
+  },
+  "Atlan": {
+    "logo": "/logos/atlan.png",
+    "url": "https://atlan.com/careers/",
+    "kind": "career"
+  },
+  "Kissflow": {
+    "logo": "/logos/kissflow.png",
+    "url": "https://careers.kissflow.com/",
+    "kind": "career"
+  },
+  "Sarvam AI": {
+    "logo": "/logos/sarvamai.png",
+    "url": "https://www.sarvam.ai/careers",
+    "kind": "career"
+  },
+  "Yellow.ai": {
+    "logo": "/logos/yellowai.png",
+    "url": "https://yellow.ai/career/",
+    "kind": "career"
+  },
+  "Intellect Design Arena": {
+    "logo": "/logos/intellectdesignarena.png",
+    "url": "https://intellectdesign.com/careers/",
+    "kind": "career"
+  },
+  "Uniphore": {
+    "logo": "/logos/uniphore.png",
+    "url": "https://www.uniphore.com/careers/",
+    "kind": "career"
+  },
+  "Fiserv": {
+    "logo": "/logos/fiserv.png",
+    "url": "https://careers.fiserv.com/us/en/search-results",
+    "kind": "career"
+  },
+  "Keka": {
+    "logo": "/logos/keka.png",
+    "url": "https://www.keka.com/skills-management-software/",
+    "kind": "career"
+  },
+  "Exotel": {
+    "logo": "/logos/exotel.png",
+    "url": "https://exotel.com/about-us/careers/",
+    "kind": "career"
+  },
+  "TestMu AI": {
+    "logo": "/logos/testmuai.png",
+    "url": "https://www.testmuai.com/career/",
+    "kind": "career"
+  },
+  "Darwinbox": {
+    "logo": "/logos/darwinbox.png",
+    "url": "https://darwinbox.com/careers",
+    "kind": "career"
+  },
+  "Facilio": {
+    "logo": "/logos/facilio.png",
+    "url": "https://facilio.com/product/work-order-software/",
+    "kind": "career"
+  },
+  "CleverTap": {
+    "logo": "/logos/clevertap.png",
+    "url": "https://clevertap.com/careers/",
+    "kind": "career"
+  },
+  "Murf AI": {
+    "logo": "/logos/murfai.png",
+    "url": "https://murf.ai/careers",
+    "kind": "career"
+  },
+  "Sprinto": {
+    "logo": "/logos/sprinto.png",
+    "url": "https://sprinto.com/careers",
+    "kind": "career"
+  },
+  "Capillary Technologies": {
+    "logo": "/logos/capillarytechnologies.png",
+    "url": "https://capillarytech.com/careers",
+    "kind": "career"
+  },
+  "MoEngage": {
+    "logo": "/logos/moengage.png",
+    "url": "https://www.moengage.com/careers/",
+    "kind": "career"
+  },
+  "Rocketlane": {
+    "logo": "/logos/rocketlane.png",
+    "url": "https://careers.kula.ai/rocketlane",
+    "kind": "career"
+  },
+  "Facets.cloud": {
+    "logo": "/logos/facetscloud.png",
+    "url": "https://facets.cloud/careers",
+    "kind": "career"
+  },
+  "Haptik": {
+    "logo": "/logos/haptik.png",
+    "url": "https://www.haptik.ai/careers",
+    "kind": "career"
+  },
+  "Frappe Technologies": {
+    "logo": "/logos/frappetechnologies.png",
+    "url": "https://frappe.io/careers",
+    "kind": "career"
+  },
+  "WebEngage": {
+    "logo": "/logos/webengage.png",
+    "url": "https://webengage.com/current-openings/",
+    "kind": "career"
+  },
+  "DronaHQ": {
+    "logo": "/logos/dronahq.png",
+    "url": "https://www.dronahq.com/careers/",
+    "kind": "career"
+  },
+  "Amagi": {
+    "logo": "/logos/amagi.png",
+    "url": "https://www.amagi.com/careers",
+    "kind": "career"
+  },
+  "Spendflo": {
+    "logo": "/logos/spendflo.png",
+    "url": "https://spendflo.zohorecruit.com/jobs/Job-openings",
+    "kind": "career"
+  },
+  "Perfios": {
+    "logo": "/logos/perfios.png",
+    "url": "https://perfios.ai/careers/",
+    "kind": "career"
+  },
+  "Fyle": {
+    "logo": "/logos/fyle.svg",
+    "url": "https://www.fylehq.com/company/team/join",
+    "kind": "career"
+  },
+  "WhatBytes": {
+    "logo": "/logos/whatbytes.png",
+    "url": "https://www.whatbytes.com/",
+    "kind": "website"
+  },
+  "Wingify": {
+    "logo": "/logos/wingify.png",
+    "url": "https://wingify.com/company/careers/",
+    "kind": "career"
+  },
+  "Nanonets": {
+    "logo": "/logos/nanonets.png",
+    "url": "https://nanonets.com/careers",
+    "kind": "career"
+  },
+  "JungleWorks": {
+    "logo": "/logos/jungleworks.png",
+    "url": "https://jungleworks.com/careers/",
+    "kind": "career"
+  },
+  "Sprinklr": {
+    "logo": "/logos/sprinklr.png",
+    "url": "https://www.sprinklr.com/careers/",
+    "kind": "career"
+  },
+  "Mad Street Den": {
+    "logo": "/logos/madstreetden.ico",
+    "url": "https://madstreetden.com/careers",
+    "kind": "career"
+  },
+  "Browserbase": {
+    "logo": "/logos/browserbase.png",
+    "url": "https://www.browserbase.com/careers",
+    "kind": "career"
+  },
+  "Newgen Software": {
+    "logo": "/logos/newgensoftware.png",
+    "url": "https://newgensoft.com/company/careers/",
+    "kind": "career"
+  },
+  "RateGain": {
+    "logo": "/logos/rategain.png",
+    "url": "https://rategain.com/careers",
+    "kind": "career"
+  },
+  "Hiver": {
+    "logo": "/logos/hiver.png",
+    "url": "https://hiverhq.com/careers",
+    "kind": "career"
+  },
+  "Innovaccer": {
+    "logo": "/logos/innovaccer.png",
+    "url": "https://innovaccer.ai/careers",
+    "kind": "career"
+  },
+  "Leena AI": {
+    "logo": "/logos/leenaai.png",
+    "url": "https://leena.ai/careers",
+    "kind": "career"
+  },
+  "O9 Solutions": {
+    "logo": "/logos/o9solutions.png",
+    "url": "https://o9solutions.com/careers",
+    "kind": "career"
+  },
+  "Vymo": {
+    "logo": "/logos/vymo.png",
+    "url": "https://vymo.com/careers",
+    "kind": "career"
+  },
+  "SurveySparrow": {
+    "logo": "/logos/surveysparrow.png",
+    "url": "https://surveysparrow.com/careers/?itm_source=website&itm_medium=footer1&itm_campaign=internal-page&itm_content=/careers",
+    "kind": "career"
+  },
+  "HighRadius": {
+    "logo": "/logos/highradius.png",
+    "url": "https://www.highradius.com/about/career/",
+    "kind": "career"
+  },
+  "Unstop": {
+    "logo": "/logos/unstop.svg",
+    "url": "https://unstop.com/careers",
+    "kind": "career"
+  },
+  "Netflix": {
+    "logo": "/logos/netflix.svg",
+    "url": "https://jobs.netflix.com",
+    "kind": "career"
+  },
+  "Walmart": {
+    "logo": "/logos/walmart.png",
+    "url": "https://careers.walmart.com",
+    "kind": "career"
+  },
+  "Target": {
+    "logo": "/logos/target.svg",
+    "url": "https://corporate.target.com/careers",
+    "kind": "career"
+  },
+  "Pando": {
+    "logo": "/logos/pando.png",
+    "url": "https://pando.ai/company/life-at-pando",
+    "kind": "career"
+  },
+  "Appsmith": {
+    "logo": "/logos/appsmith.svg",
+    "url": "https://www.appsmith.com/careers",
+    "kind": "career"
+  },
+  "Ozonetel": {
+    "logo": "/logos/ozonetel.png",
+    "url": "https://ozonetel.com/careers/",
+    "kind": "career"
+  },
+  "Fractal": {
+    "logo": "/logos/fractal.png",
+    "url": "https://fractal.ai/careers",
+    "kind": "career"
+  },
+  "Observe.AI": {
+    "logo": "/logos/observeai.png",
+    "url": "https://www.observe.ai/careers",
+    "kind": "career"
+  },
+  "Wingman": {
+    "logo": "",
+    "url": "https://trywingman.com",
+    "kind": "website"
+  },
+  "Amazon Web Services": {
+    "logo": "/logos/amazonwebservices.png",
+    "url": "https://www.amazon.jobs/content/en/teams/amazon-web-services/?nc2=h_dsc_aa_car",
+    "kind": "career"
+  },
+  "Philips": {
+    "logo": "/logos/philips.png",
+    "url": "https://www.careers.philips.com/",
+    "kind": "career"
+  },
+  "Siemens": {
+    "logo": "/logos/siemens.svg",
+    "url": "https://www.siemens.com/en-us/company/jobs/",
+    "kind": "career"
+  },
+  "Increff": {
+    "logo": "/logos/increff.png",
+    "url": "https://www.increff.com/careers",
+    "kind": "career"
+  },
+  "Siemens Healthineers": {
+    "logo": "/logos/siemenshealthineers.png",
+    "url": "https://www.siemens-healthineers.com/careers",
+    "kind": "career"
+  },
+  "Samsung": {
+    "logo": "/logos/samsung.svg",
+    "url": "https://www.samsung.com/in/about-us/careers/",
+    "kind": "career"
+  },
+  "Panasonic": {
+    "logo": "/logos/panasonic.svg",
+    "url": "https://www.panasoniccareersindia.in/",
+    "kind": "career"
+  },
+  "Ericsson": {
+    "logo": "/logos/ericsson.svg",
+    "url": "https://ericsson.com/en/careers",
+    "kind": "career"
+  },
+  "Bosch": {
+    "logo": "/logos/bosch.svg",
+    "url": "https://jobs.bosch.com/en?pages=1&country=in",
+    "kind": "career"
+  },
+  "LG Electronics": {
+    "logo": "/logos/lgelectronics.png",
+    "url": "https://www.lg.com/in/about-lg/careers/",
+    "kind": "career"
+  },
+  "Honeywell": {
+    "logo": "/logos/honeywell.png",
+    "url": "https://careers.honeywell.com",
+    "kind": "career"
+  },
+  "Sony": {
+    "logo": "/logos/sony.svg",
+    "url": "https://www.sony.com/en/SonyInfo/Employee/",
+    "kind": "career"
+  },
+  "GE Vernova": {
+    "logo": "/logos/gevernova.png",
+    "url": "https://careers.gevernova.com/",
+    "kind": "career"
+  },
+  "Tesco Bengaluru": {
+    "logo": "/logos/tescobengaluru.png",
+    "url": "https://tescobengaluru.com/careers",
+    "kind": "career"
+  },
+  "GE Aerospace": {
+    "logo": "/logos/geaerospace.png",
+    "url": "https://careers.geaerospace.com/global/en/home",
+    "kind": "career"
+  },
+  "ABB": {
+    "logo": "/logos/abb.svg",
+    "url": "https://abb.com/global/en/company/careers",
+    "kind": "career"
+  },
+  "Grazitti Interactive": {
+    "logo": "/logos/grazittiinteractive.png",
+    "url": "https://www.grazitti.com/company/careers/",
+    "kind": "career"
+  },
+  "Nokia": {
+    "logo": "/logos/nokia.svg",
+    "url": "https://www.nokia.com/careers/",
+    "kind": "career"
+  },
+  "Mercedes-Benz": {
+    "logo": "/logos/mercedesbenz.png",
+    "url": "https://group.mercedes-benz.com/careers/pupils/holiday-jobs/",
+    "kind": "career"
+  },
+  "Shell": {
+    "logo": "/logos/shell.svg",
+    "url": "https://shell.com/careers.html",
+    "kind": "career"
+  },
+  "ExxonMobil": {
+    "logo": "/logos/exxonmobil.png",
+    "url": "https://jobs.exxonmobil.com",
+    "kind": "career"
+  },
+  "DHL": {
+    "logo": "/logos/dhl.svg",
+    "url": "https://careers.dhl.com",
+    "kind": "career"
+  },
+  "Chevron": {
+    "logo": "/logos/chevron.png",
+    "url": "https://careers.chevron.com",
+    "kind": "career"
+  },
+  "Boeing": {
+    "logo": "/logos/boeing.svg",
+    "url": "https://jobs.boeing.com",
+    "kind": "career"
+  },
+  "BMW Group": {
+    "logo": "/logos/bmwgroup.png",
+    "url": "https://www.bmwgroup.jobs/en.html",
+    "kind": "career"
+  },
+  "BP": {
+    "logo": "",
+    "url": "https://bp.com/en/global/corporate/careers.html",
+    "kind": "career"
+  },
+  "Maersk": {
+    "logo": "/logos/maersk.png",
+    "url": "https://maersk.com/careers",
+    "kind": "career"
+  },
+  "Booking.com": {
+    "logo": "/logos/bookingcom.svg",
+    "url": "https://careers.booking.com",
+    "kind": "career"
+  },
+  "Volkswagen": {
+    "logo": "/logos/volkswagen.svg",
+    "url": "https://www.volkswagen-group.com/en/career-16057",
+    "kind": "career"
+  },
+  "Airbnb": {
+    "logo": "/logos/airbnb.svg",
+    "url": "https://careers.airbnb.com",
+    "kind": "career"
+  },
+  "LinkedIn": {
+    "logo": "/logos/linkedin.png",
+    "url": "https://careers.linkedin.com",
+    "kind": "career"
+  },
+  "Airbus": {
+    "logo": "/logos/airbus.svg",
+    "url": "https://www.airbus.com/en/careers",
+    "kind": "career"
+  },
+  "Dropbox": {
+    "logo": "/logos/dropbox.svg",
+    "url": "https://jobs.dropbox.com",
+    "kind": "career"
+  },
+  "Elsevier": {
+    "logo": "/logos/elsevier.svg",
+    "url": "https://www.elsevier.com/about/careers",
+    "kind": "career"
+  },
+  "Spotify": {
+    "logo": "/logos/spotify.svg",
+    "url": "https://lifeatspotify.com/jobs",
+    "kind": "career"
+  },
+  "Renault Nissan": {
+    "logo": "/logos/renaultnissan.png",
+    "url": "https://renaultgroup.com/en/careers/",
+    "kind": "career"
+  },
+  "Schneider Electric": {
+    "logo": "/logos/schneiderelectric.svg",
+    "url": "https://www.se.com/ww/en/about-us/careers/overview/",
+    "kind": "career"
+  },
+  "Snowflake": {
+    "logo": "/logos/snowflake.svg",
+    "url": "https://careers.snowflake.com",
+    "kind": "career"
+  },
+  "Notion": {
+    "logo": "/logos/notion.svg",
+    "url": "https://www.notion.com/careers",
+    "kind": "career"
+  },
+  "Continental": {
+    "logo": "/logos/continental.png",
+    "url": "https://www.continental.com/en/career/",
+    "kind": "career"
+  },
+  "Canva": {
+    "logo": "/logos/canva.png",
+    "url": "https://canva.com/careers/",
+    "kind": "career"
+  },
+  "Thomson Reuters": {
+    "logo": "/logos/thomsonreuters.png",
+    "url": "https://www.thomsonreuters.com/en/careers",
+    "kind": "career"
+  },
+  "Expedia Group": {
+    "logo": "/logos/expediagroup.png",
+    "url": "https://careers.expediagroup.com/emerging-talent-and-careers",
+    "kind": "career"
+  },
+  "Confluent": {
+    "logo": "/logos/confluent.png",
+    "url": "https://careers.confluent.io/",
+    "kind": "career"
+  },
+  "Cloudflare": {
+    "logo": "/logos/cloudflare.svg",
+    "url": "https://www.cloudflare.com/careers/",
+    "kind": "career"
+  },
+  "Elastic": {
+    "logo": "/logos/elastic.svg",
+    "url": "https://www.elastic.co/careers",
+    "kind": "career"
+  },
+  "Databricks": {
+    "logo": "/logos/databricks.svg",
+    "url": "https://www.databricks.com/company/careers/open-positions",
+    "kind": "career"
+  },
+  "Workiva": {
+    "logo": "/logos/workiva.png",
+    "url": "https://workiva.com/careers",
+    "kind": "career"
+  },
+  "Figma": {
+    "logo": "/logos/figma.svg",
+    "url": "https://www.figma.com/careers/",
+    "kind": "career"
+  },
+  "MongoDB": {
+    "logo": "/logos/mongodb.svg",
+    "url": "https://www.mongodb.com/company/careers",
+    "kind": "career"
+  },
+  "ZoomInfo": {
+    "logo": "/logos/zoominfo.png",
+    "url": "https://www.zoominfo.com/careers",
+    "kind": "career"
+  },
+  "Twilio": {
+    "logo": "/logos/twilio.png",
+    "url": "https://www.twilio.com/en-us/careers",
+    "kind": "career"
+  },
+  "Micron": {
+    "logo": "/logos/micron.png",
+    "url": "https://www.micron.com/about/careers",
+    "kind": "career"
+  },
+  "AMD": {
+    "logo": "/logos/amd.svg",
+    "url": "https://www.amd.com/en/corporate/careers.html",
+    "kind": "career"
+  },
+  "Zoom": {
+    "logo": "/logos/zoom.svg",
+    "url": "https://www.careers.zoom.us/",
+    "kind": "career"
+  },
+  "Texas Instruments": {
+    "logo": "/logos/texasinstruments.png",
+    "url": "https://ti.com/careers",
+    "kind": "career"
+  },
+  "Zerodha": {
+    "logo": "/logos/zerodha.svg",
+    "url": "https://careers.zerodha.com/",
+    "kind": "career"
+  },
+  "Easebuzz": {
+    "logo": "/logos/easebuzz.ico",
+    "url": "https://easebuzz.in/careers/",
+    "kind": "career"
+  },
+  "Arm": {
+    "logo": "/logos/arm.svg",
+    "url": "https://careers.arm.com/",
+    "kind": "career"
+  },
+  "RELX": {
+    "logo": "/logos/relx.png",
+    "url": "https://relx.com/careers",
+    "kind": "career"
+  },
+  "Autodesk": {
+    "logo": "/logos/autodesk.svg",
+    "url": "https://autodesk.com/careers",
+    "kind": "career"
+  },
+  "Synopsys": {
+    "logo": "/logos/synopsys.svg",
+    "url": "https://synopsys.com/company/careers.html",
+    "kind": "career",
+    "logoSource": "https://en.wikipedia.org/wiki/Synopsys"
+  },
+  "PTC": {
+    "logo": "/logos/ptc.png",
+    "url": "https://www.ptc.com/en/careers",
+    "kind": "career"
+  },
+  "Airpay": {
+    "logo": "/logos/airpay.png",
+    "url": "https://airpay.co.in/careers",
+    "kind": "career"
+  },
+  "Applied Materials": {
+    "logo": "/logos/appliedmaterials.png",
+    "url": "https://www.appliedmaterials.com/in/en/careers.html",
+    "kind": "career"
+  },
+  "Decentro": {
+    "logo": "/logos/decentro.png",
+    "url": "https://decentro.tech/careers",
+    "kind": "career"
+  },
+  "OneCard": {
+    "logo": "/logos/onecard.png",
+    "url": "https://getonecard.app/careers/",
+    "kind": "career"
+  },
+  "Moneyview": {
+    "logo": "/logos/moneyview.png",
+    "url": "https://moneyview.in/careers",
+    "kind": "career"
+  },
+  "KreditBee": {
+    "logo": "/logos/kreditbee.png",
+    "url": "https://kreditbee.darwinbox.in/ms/candidatev2/main/careers/home",
+    "kind": "career"
+  },
+  "NTT DATA Payment Services": {
+    "logo": "/logos/nttdatapaymentservices.png",
+    "url": "https://in.nttdatapay.com/en/company/careers",
+    "kind": "career"
+  },
+  "Navi": {
+    "logo": "/logos/navi.png",
+    "url": "https://navi.com/careers",
+    "kind": "career"
+  },
+  "Fibe": {
+    "logo": "/logos/fibe.png",
+    "url": "https://www.fibe.in/careers/",
+    "kind": "career"
+  },
+  "Hyperface": {
+    "logo": "/logos/hyperface.png",
+    "url": "https://hyperface.co/careers",
+    "kind": "career"
+  },
+  "Yap": {
+    "logo": "",
+    "url": "https://yapilabs.com/careers",
+    "kind": "career"
+  },
+  "Infibeam Avenues": {
+    "logo": "/logos/infibeamavenues.png",
+    "url": "https://avenuesai.com/career-opportunities",
+    "kind": "career"
+  },
+  "Card91": {
+    "logo": "",
+    "url": "https://card91.io/careers",
+    "kind": "career"
+  },
+  "Tesco": {
+    "logo": "/logos/tesco.svg",
+    "url": "https://tescogroup.com/careers/",
+    "kind": "career"
+  },
+  "FinBox": {
+    "logo": "/logos/finbox.png",
+    "url": "https://www.finbox.in/careers",
+    "kind": "career"
+  },
+  "Bosch Global Software Technologies": {
+    "logo": "/logos/boschglobalsoftwaretechnologies.png",
+    "url": "https://bosch-softwaretechnologies.com/careers",
+    "kind": "career"
+  },
+  "Niyo": {
+    "logo": "/logos/niyo.png",
+    "url": "https://goniyo.com/careers",
+    "kind": "career"
+  },
+  "CoinDCX": {
+    "logo": "/logos/coindcx.png",
+    "url": "https://coindcx.com/opportunities",
+    "kind": "career"
+  },
+  "IppoPay": {
+    "logo": "/logos/ippopay.png",
+    "url": "https://ippopay.com/careers",
+    "kind": "career"
+  },
+  "PayGlocal": {
+    "logo": "/logos/payglocal.png",
+    "url": "https://payglocal.in/careers",
+    "kind": "career"
+  },
+  "CoinSwitch": {
+    "logo": "/logos/coinswitch.png",
+    "url": "https://recruiterflow.com/coinswitch/jobs",
+    "kind": "career"
+  },
+  "Upstox": {
+    "logo": "/logos/upstox.png",
+    "url": "https://upstox.com/careers/",
+    "kind": "career"
+  },
+  "INDmoney": {
+    "logo": "/logos/indmoney.png",
+    "url": "https://indmoney.com/careers",
+    "kind": "career"
+  },
+  "Angel One": {
+    "logo": "/logos/angelone.ico",
+    "url": "https://www.angelone.in/careers",
+    "kind": "career"
+  },
+  "RupeeCircle": {
+    "logo": "",
+    "url": "https://rupeecircle.com",
+    "kind": "website"
+  },
+  "CredAvenue / Yubi": {
+    "logo": "/logos/credavenueyubi.png",
+    "url": "https://go-yubi.com/careers/",
+    "kind": "career"
+  },
+  "Cadence": {
+    "logo": "/logos/cadence.png",
+    "url": "https://www.cadence.com/en_US/home/company/careers.html",
+    "kind": "career"
+  },
+  "NSE": {
+    "logo": "/logos/nse.png",
+    "url": "https://www.nseindia.in/careers-at-nse",
+    "kind": "career"
+  },
+  "Protean eGov": {
+    "logo": "/logos/proteanegov.png",
+    "url": "https://protean-tinpan.com/careers",
+    "kind": "career"
+  },
+  "CASHe": {
+    "logo": "/logos/cashe.png",
+    "url": "https://cashe.co.in/careers",
+    "kind": "career"
+  },
+  "BSE": {
+    "logo": "/logos/bse.ico",
+    "url": "https://bseindia.com/careers",
+    "kind": "career"
+  },
+  "CashKaro": {
+    "logo": "/logos/cashkaro.png",
+    "url": "https://cashkaro.com/page/careers",
+    "kind": "career"
+  },
+  "Rupeek": {
+    "logo": "/logos/rupeek.png",
+    "url": "https://rupeek.com/careers?city=undefined",
+    "kind": "career"
+  },
+  "CAMS": {
+    "logo": "/logos/cams.png",
+    "url": "https://camsonline.com/careers",
+    "kind": "career"
+  },
+  "Jiffy.ai": {
+    "logo": "/logos/jiffyai.png",
+    "url": "https://recruitcareers.zappyhire.com/en/jiffy",
+    "kind": "career"
+  },
+  "Acko": {
+    "logo": "/logos/acko.png",
+    "url": "https://www.acko.com/careers/",
+    "kind": "career"
+  },
+  "EnKash": {
+    "logo": "/logos/enkash.png",
+    "url": "https://www.enkash.com/careers",
+    "kind": "career"
+  },
+  "Digit Insurance": {
+    "logo": "/logos/digitinsurance.png",
+    "url": "https://www.godigit.com/careers",
+    "kind": "career"
+  },
+  "CarDekho": {
+    "logo": "/logos/cardekho.png",
+    "url": "https://careers.cardekho.com/",
+    "kind": "career"
+  },
+  "Karbon": {
+    "logo": "/logos/karbon.png",
+    "url": "https://www.karboncard.com/about",
+    "kind": "career"
+  },
+  "Blackbuck": {
+    "logo": "/logos/blackbuck.png",
+    "url": "https://blackbuck.com/careers",
+    "kind": "career"
+  },
+  "Apna": {
+    "logo": "/logos/apna.png",
+    "url": "https://apna.co/jobs",
+    "kind": "career"
+  },
+  "EaseMyTrip": {
+    "logo": "/logos/easemytrip.png",
+    "url": "https://www.easemytrip.com/career.html",
+    "kind": "career"
+  },
+  "MProfit": {
+    "logo": "/logos/mprofit.png",
+    "url": "https://careers.mprofit.in/",
+    "kind": "career"
+  },
+  "GlobalBees": {
+    "logo": "/logos/globalbees.png",
+    "url": "https://globalbees.com/career.html",
+    "kind": "career"
+  },
+  "Good Glamm Group": {
+    "logo": "",
+    "url": "https://thegoodglammgroup.com/careers",
+    "kind": "career"
+  },
+  "Droom": {
+    "logo": "/logos/droom.png",
+    "url": "https://droom.in/career",
+    "kind": "career"
+  },
+  "Curefit": {
+    "logo": "/logos/curefit.png",
+    "url": "https://careers.cult.fit/cult/",
+    "kind": "career"
+  },
+  "Honasa Consumer": {
+    "logo": "/logos/honasaconsumer.png",
+    "url": "https://honasa.in/pages/careers",
+    "kind": "career"
+  },
+  "MapmyIndia": {
+    "logo": "/logos/mapmyindia.png",
+    "url": "https://about.mappls.com/careers",
+    "kind": "career"
+  },
+  "Mamaearth": {
+    "logo": "/logos/mamaearth.png",
+    "url": "https://mamaearth.in/careers",
+    "kind": "career"
+  },
+  "Moglix": {
+    "logo": "/logos/moglix.png",
+    "url": "https://www.moglix.com/career",
+    "kind": "career"
+  },
+  "PharmEasy": {
+    "logo": "/logos/pharmeasy.ico",
+    "url": "https://pharmeasy.in/careers",
+    "kind": "career"
+  },
+  "Mensa Brands": {
+    "logo": "/logos/mensabrands.png",
+    "url": "https://brndme.in/join-us.html",
+    "kind": "career"
+  },
+  "NoBroker": {
+    "logo": "/logos/nobroker.png",
+    "url": "https://nobroker.in/careers",
+    "kind": "career"
+  },
+  "Pristyn Care": {
+    "logo": "/logos/pristyncare.png",
+    "url": "https://www.pristyncare.com/company/careers/",
+    "kind": "career"
+  },
+  "Eruditus": {
+    "logo": "/logos/eruditus.png",
+    "url": "https://eruditus.com/careers",
+    "kind": "career"
+  },
+  "OfBusiness": {
+    "logo": "",
+    "url": "https://ofbusiness.com/careers",
+    "kind": "career"
+  },
+  "ShareChat": {
+    "logo": "/logos/sharechat.png",
+    "url": "https://sharechat.com/careers",
+    "kind": "career"
+  },
+  "Spinny": {
+    "logo": "/logos/spinny.png",
+    "url": "https://www.spinny.com/careers/",
+    "kind": "career"
+  },
+  "Vedantu": {
+    "logo": "/logos/vedantu.png",
+    "url": "https://www.vedantu.com/careers?itm_source=Homepage&itm_medium=Footer&itm_campaign=Homepage_VarB2&itm_content=Quick_Links",
+    "kind": "career"
+  },
+  "upGrad": {
+    "logo": "/logos/upgrad.png",
+    "url": "https://www.upgrad.com/careers/",
+    "kind": "career"
+  },
+  "FirstCry": {
+    "logo": "/logos/firstcry.png",
+    "url": "https://firstcry.com/careers",
+    "kind": "career"
+  },
+  "Porter": {
+    "logo": "/logos/porter.png",
+    "url": "https://porter.in/careers",
+    "kind": "career"
+  },
+  "Ather Energy": {
+    "logo": "/logos/atherenergy.png",
+    "url": "https://atherenergy.com/careers",
+    "kind": "career"
+  },
+  "Rapido": {
+    "logo": "/logos/rapido.png",
+    "url": "https://rapido.bike/Careers",
+    "kind": "career"
+  },
+  "Zetwerk": {
+    "logo": "/logos/zetwerk.svg",
+    "url": "https://www.zetwerk.com/careers/#current-open-positions",
+    "kind": "career"
+  },
+  "CARS24": {
+    "logo": "/logos/cars24.png",
+    "url": "https://careers.cars24.com/",
+    "kind": "career"
+  },
+  "Licious": {
+    "logo": "/logos/licious.png",
+    "url": "https://licious.in/careers",
+    "kind": "career"
+  },
+  "Purplle": {
+    "logo": "/logos/purplle.svg",
+    "url": "https://purplle.turbohire.co/careerpage/3ed17e54-f66f-4ade-90b9-ef064dc6fbd6",
+    "kind": "career"
+  },
+  "Shiprocket": {
+    "logo": "/logos/shiprocket.png",
+    "url": "https://careers.shiprocket.in/",
+    "kind": "career"
+  },
+  "Krutrim": {
+    "logo": "/logos/krutrim.png",
+    "url": "https://olakrutrim.com/careers",
+    "kind": "career"
+  },
+  "Physics Wallah": {
+    "logo": "/logos/physicswallah.png",
+    "url": "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/home",
+    "kind": "career"
+  },
+  "Livspace": {
+    "logo": "/logos/livspace.png",
+    "url": "https://www.livspace.com/in/careers",
+    "kind": "career"
+  },
+  "ElasticRun": {
+    "logo": "/logos/elasticrun.png",
+    "url": "https://www.elastic.run/careers",
+    "kind": "career"
+  },
+  "DealShare": {
+    "logo": "/logos/dealshare.png",
+    "url": "https://about.dealshare.in/",
+    "kind": "career"
+  },
+  "Oxyzo": {
+    "logo": "/logos/oxyzo.png",
+    "url": "https://oxyzo.in/careers",
+    "kind": "career"
+  },
+  "LEAD School": {
+    "logo": "/logos/leadschool.png",
+    "url": "https://myleadschool.darwinbox.in/jobs",
+    "kind": "career"
+  },
+  "Games24x7": {
+    "logo": "/logos/games24x7.png",
+    "url": "https://games24x7.com/careers",
+    "kind": "career"
+  },
+  "Xpressbees": {
+    "logo": "/logos/xpressbees.png",
+    "url": "https://xpressbees.com/careers",
+    "kind": "career"
+  },
+  "MPL": {
+    "logo": "/logos/mpl.png",
+    "url": "https://mpl.live/careers",
+    "kind": "career"
+  },
+  "MediBuddy": {
+    "logo": "/logos/medibuddy.png",
+    "url": "https://medibuddy.in/careers",
+    "kind": "career"
+  },
+  "Netradyne": {
+    "logo": "/logos/netradyne.png",
+    "url": "https://www.netradyne.com/company/careers",
+    "kind": "career"
+  },
+  "Practo": {
+    "logo": "/logos/practo.png",
+    "url": "https://www.practo.com/company/careers",
+    "kind": "career"
+  },
+  "The Better India": {
+    "logo": "/logos/thebetterindia.png",
+    "url": "https://thebetterindia.com/career",
+    "kind": "career"
+  },
+  "Euler Motors": {
+    "logo": "/logos/eulermotors.png",
+    "url": "https://eulermotors.com/careers",
+    "kind": "career"
+  },
+  "Healthify": {
+    "logo": "/logos/healthify.png",
+    "url": "https://healthifyme.com/careers",
+    "kind": "career"
+  },
+  "Infra.Market": {
+    "logo": "",
+    "url": "https://infra.market/careers/",
+    "kind": "career"
+  },
+  "boAt": {
+    "logo": "/logos/boat.svg",
+    "url": "https://www.boat-lifestyle.com/pages/boat-careers",
+    "kind": "career"
+  },
+  "UrbanPiper": {
+    "logo": "/logos/urbanpiper.png",
+    "url": "https://urbanpiper.keka.com/careers",
+    "kind": "career"
+  },
+  "DeHaat": {
+    "logo": "/logos/dehaat.png",
+    "url": "https://agrevolution.in/careers",
+    "kind": "career"
+  },
+  "Fassos": {
+    "logo": "/logos/fassos.png",
+    "url": "https://faasos.com/",
+    "kind": "website"
+  },
+  "Country Delight": {
+    "logo": "/logos/countrydelight.png",
+    "url": "https://countrydelight.in/careers",
+    "kind": "career"
+  },
+  "Ola Electric": {
+    "logo": "/logos/olaelectric.png",
+    "url": "https://www.olaelectric.com/careers",
+    "kind": "career"
+  },
+  "Wakefit": {
+    "logo": "/logos/wakefit.png",
+    "url": "https://wakefit.co/pages/careers",
+    "kind": "career"
+  },
+  "Ninjacart": {
+    "logo": "/logos/ninjacart.png",
+    "url": "https://ninjacart.com/careers",
+    "kind": "career"
+  },
+  "Atomberg": {
+    "logo": "/logos/atomberg.png",
+    "url": "https://atomberg.com/pages/careers",
+    "kind": "career"
+  },
+  "Furlenco": {
+    "logo": "",
+    "url": "https://furlenco.com/careers",
+    "kind": "career"
+  },
+  "Drools": {
+    "logo": "/logos/drools.png",
+    "url": "https://drools.com/",
+    "kind": "website"
+  },
+  "AgroStar": {
+    "logo": "/logos/agrostar.png",
+    "url": "https://agrostar.in/careers",
+    "kind": "career"
+  },
+  "Lenskart": {
+    "logo": "/logos/lenskart.png",
+    "url": "https://www.lenskart.com/careers-at-lenskart?tabId=allCountries",
+    "kind": "career"
+  },
+  "Agnikul Cosmos": {
+    "logo": "/logos/agnikulcosmos.png",
+    "url": "https://agnikul.in/careers/",
+    "kind": "career"
+  },
+  "Sugar Cosmetics": {
+    "logo": "/logos/sugarcosmetics.png",
+    "url": "https://in.sugarcosmetics.com/pages/careers",
+    "kind": "career"
+  },
+  "GalaxEye": {
+    "logo": "/logos/galaxeye.png",
+    "url": "https://galaxeye.space/job-portal",
+    "kind": "career"
+  },
+  "AppsForBharat": {
+    "logo": "/logos/appsforbharat.png",
+    "url": "https://www.appsforbharat.com/en/careers",
+    "kind": "career"
+  },
+  "Tech Mahindra": {
+    "logo": "/logos/techmahindra.png",
+    "url": "https://careers.techmahindra.com",
+    "kind": "career"
+  },
+  "ideaForge": {
+    "logo": "/logos/ideaforge.png",
+    "url": "https://ideaforgetech.com/career",
+    "kind": "career"
+  },
+  "Skyroot Aerospace": {
+    "logo": "/logos/skyrootaerospace.png",
+    "url": "https://www.skyroot.in/careers",
+    "kind": "career"
+  },
+  "Mphasis": {
+    "logo": "/logos/mphasis.png",
+    "url": "https://careers.mphasis.com/home.html",
+    "kind": "career"
+  },
+  "Genpact": {
+    "logo": "/logos/genpact.png",
+    "url": "https://www.genpact.com/careers",
+    "kind": "career"
+  },
+  "Hexaware": {
+    "logo": "/logos/hexaware.png",
+    "url": "https://jobs.hexaware.com/",
+    "kind": "career"
+  },
+  "Pixxel": {
+    "logo": "/logos/pixxel.png",
+    "url": "https://www.pixxel.space/careers",
+    "kind": "career"
+  },
+  "Fampay": {
+    "logo": "/logos/fampay.svg",
+    "url": "https://fampay.in/careers",
+    "kind": "career"
+  },
+  "Coforge": {
+    "logo": "/logos/coforge.png",
+    "url": "https://careers.coforge.com/coforge/",
+    "kind": "career"
+  },
+  "Zensar": {
+    "logo": "/logos/zensar.svg",
+    "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+    "kind": "career"
+  },
+  "LTIMindtree": {
+    "logo": "/logos/ltimindtree.png",
+    "url": "https://www.ltm.com/careers",
+    "kind": "career"
+  },
+  "Birlasoft": {
+    "logo": "/logos/birlasoft.png",
+    "url": "https://www.birlasoft.com/careers",
+    "kind": "career"
+  },
+  "Deciml": {
+    "logo": "",
+    "url": "https://deciml.in",
+    "kind": "website"
+  },
+  "Persistent Systems": {
+    "logo": "/logos/persistentsystems.png",
+    "url": "https://persistent.com/careers/",
+    "kind": "career"
+  },
+  "UST": {
+    "logo": "/logos/ust.png",
+    "url": "https://ust.com/en/careers",
+    "kind": "career"
+  },
+  "EPAM": {
+    "logo": "",
+    "url": "https://epam.com/careers",
+    "kind": "career"
+  },
+  "Tata Elxsi": {
+    "logo": "/logos/tataelxsi.png",
+    "url": "https://www.tataelxsi.com/careers-punarjani",
+    "kind": "career"
+  },
+  "Tonbo Imaging": {
+    "logo": "/logos/tonboimaging.png",
+    "url": "https://tonboimaging.com/main/careers/india/",
+    "kind": "career"
+  },
+  "Virtusa": {
+    "logo": "/logos/virtusa.png",
+    "url": "https://www.virtusa.com/careers",
+    "kind": "career"
+  },
+  "Rebel Foods": {
+    "logo": "",
+    "url": "https://rebelfoods.com/careers",
+    "kind": "career"
+  },
+  "KPIT": {
+    "logo": "/logos/kpit.png",
+    "url": "https://kpit.com/careers/",
+    "kind": "career"
+  },
+  "Endava": {
+    "logo": "/logos/endava.png",
+    "url": "https://www.endava.com/careers",
+    "kind": "career"
+  },
+  "Nagarro": {
+    "logo": "/logos/nagarro.png",
+    "url": "https://www.nagarro.com/en/careers?hsLang=en",
+    "kind": "career"
+  },
+  "Happiest Minds": {
+    "logo": "/logos/happiestminds.png",
+    "url": "https://careers.happiestminds.com/",
+    "kind": "career"
+  },
+  "Sonata Software": {
+    "logo": "/logos/sonatasoftware.png",
+    "url": "https://www.sonata-software.com/careers",
+    "kind": "career"
+  },
+  "HDFC Bank": {
+    "logo": "/logos/hdfcbank.svg",
+    "url": "https://www.hdfcbank.com/personal/about-us/careers",
+    "kind": "career"
+  },
+  "ICICI Bank": {
+    "logo": "/logos/icicibank.svg",
+    "url": "https://www.icicicareers.com/CareerApplicant/Career/Home",
+    "kind": "career"
+  },
+  "Axis Bank": {
+    "logo": "/logos/axisbank.svg",
+    "url": "https://www.axis.bank.in/careers",
+    "kind": "career"
+  },
+  "Sasken": {
+    "logo": "/logos/sasken.png",
+    "url": "https://sasken.com/careers",
+    "kind": "career"
+  },
+  "State Bank of India": {
+    "logo": "/logos/statebankofindia.svg",
+    "url": "https://sbi.co.in/web/careers",
+    "kind": "career",
+    "logoSource": "https://en.wikipedia.org/wiki/State_Bank_of_India"
+  },
+  "Prodapt": {
+    "logo": "/logos/prodapt.png",
+    "url": "https://career-portal.prodapt.com/",
+    "kind": "career"
+  },
+  "IndusInd Bank": {
+    "logo": "/logos/indusindbank.png",
+    "url": "https://indusind.com/in/en/personal/careers.html",
+    "kind": "career"
+  },
+  "IDFC FIRST Bank": {
+    "logo": "/logos/idfcfirstbank.png",
+    "url": "https://careers.idfcfirst.bank.in/in/en/home?utm_source=website&utm_medium=L1TheBankCareers&utm_campaign=Careers",
+    "kind": "career"
+  },
+  "LTTS": {
+    "logo": "/logos/ltts.png",
+    "url": "https://www.ltts.com/careers",
+    "kind": "career"
+  },
+  "Federal Bank": {
+    "logo": "/logos/federalbank.svg",
+    "url": "https://federalbank.co.in/careers",
+    "kind": "career",
+    "logoSource": "https://en.wikipedia.org/wiki/Federal_Bank"
+  },
+  "Citi": {
+    "logo": "/logos/citi.png",
+    "url": "https://jobs.citi.com",
+    "kind": "career"
+  },
+  "Barclays": {
+    "logo": "/logos/barclays.svg",
+    "url": "https://search.jobs.barclays",
+    "kind": "career"
+  },
+  "Deutsche Bank": {
+    "logo": "/logos/deutschebank.svg",
+    "url": "https://careers.db.com",
+    "kind": "career"
+  },
+  "RBL Bank": {
+    "logo": "/logos/rblbank.png",
+    "url": "https://www.rbl.bank.in/careers",
+    "kind": "career"
+  },
+  "Bank of Baroda": {
+    "logo": "/logos/bankofbaroda.png",
+    "url": "https://bankofbaroda.bank.in/career",
+    "kind": "career"
+  },
+  "Yes Bank": {
+    "logo": "/logos/yesbank.png",
+    "url": "https://yesbank.in/careers",
+    "kind": "career"
+  },
+  "GlobalLogic": {
+    "logo": "/logos/globallogic.png",
+    "url": "https://www.globallogic.com/careers/",
+    "kind": "career"
+  },
+  "Kotak Mahindra Bank": {
+    "logo": "/logos/kotakmahindrabank.png",
+    "url": "https://www.kotak.bank.in/en/about-us/careers.html",
+    "kind": "career"
+  },
+  "BNP Paribas": {
+    "logo": "/logos/bnpparibas.png",
+    "url": "https://group.bnpparibas/en/careers",
+    "kind": "career"
+  },
+  "State Street": {
+    "logo": "/logos/statestreet.png",
+    "url": "https://careers.statestreet.com",
+    "kind": "career"
+  },
+  "Fidelity Investments": {
+    "logo": "/logos/fidelityinvestments.png",
+    "url": "https://jobs.fidelity.com",
+    "kind": "career"
+  },
+  "ValueLabs": {
+    "logo": "/logos/valuelabs.png",
+    "url": "https://www.valuelabs.com/careers/",
+    "kind": "career"
+  },
+  "HSBC": {
+    "logo": "/logos/hsbc.svg",
+    "url": "https://www.hsbc.com/careers",
+    "kind": "career"
+  },
+  "BlackRock": {
+    "logo": "/logos/blackrock.png",
+    "url": "https://careers.blackrock.com",
+    "kind": "career"
+  },
+  "Xoriant": {
+    "logo": "/logos/xoriant.png",
+    "url": "https://www.xoriant.com/about-xoriant/careers",
+    "kind": "career"
+  },
+  "Standard Chartered": {
+    "logo": "/logos/standardchartered.png",
+    "url": "https://sc.com/en/careers/",
+    "kind": "career"
+  },
+  "Northern Trust": {
+    "logo": "/logos/northerntrust.png",
+    "url": "https://www.northerntrust.com/asia-pac/about-us/careers",
+    "kind": "career"
+  },
+  "Wells Fargo": {
+    "logo": "/logos/wellsfargo.svg",
+    "url": "https://www.wellsfargojobs.com/en/jobs/",
+    "kind": "career"
+  },
+  "UBS": {
+    "logo": "/logos/ubs.png",
+    "url": "https://www.ubs.com/global/en/careers.html",
+    "kind": "career"
+  },
+  "Fidelity International": {
+    "logo": "/logos/fidelityinternational.png",
+    "url": "https://fidelityinternational.com/careers/",
+    "kind": "career"
+  },
+  "Societe Generale": {
+    "logo": "/logos/societegenerale.png",
+    "url": "https://societegenerale.com/en/careers",
+    "kind": "career"
+  },
+  "American International Group": {
+    "logo": "/logos/americaninternationalgroup.png",
+    "url": "https://www.aig.com/home/careers",
+    "kind": "career"
+  },
+  "Cyient": {
+    "logo": "",
+    "url": "https://cyient.com/careers",
+    "kind": "career"
+  }
+}

@@ -1,0 +1,3122 @@
+[
+  {
+    "name": "Accenture",
+    "url": "https://www.accenture.com/us-en/careers",
+    "logo": "/logos/accenture.svg",
+    "category": "IT services",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/accenture"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Adeptia",
+    "url": "https://www.adeptia.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/adeptia",
+      "Noida": "https://gccexplorer.com/gcc/adeptia"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Adidas",
+    "url": "https://www.adidas-group.com/en/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Chemicals & materials",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/adidas"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Admiral Group",
+    "url": "https://admiralgroup.co.uk/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/admiral-group-plc"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Adobe",
+    "url": "https://careers.adobe.com/",
+    "logo": "/logos/adobe.png",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/adobe",
+      "Noida": "https://gccexplorer.com/gcc/adobe"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "AECOM",
+    "url": "https://www.aecom.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/aecom"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "AGCO",
+    "url": "https://www.agcocorp.com/us/en/home.html",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/agco-corporation"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Agilent Technologies",
+    "url": "https://www.agilent.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/agilent-technologies"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Air Products",
+    "url": "https://careers.airproducts.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Chemicals & materials",
+    "locations": [
+      "Alembic City",
+      "Vadodara"
+    ],
+    "sources": {
+      "Alembic City": "https://www.barandbench.com/amp/story/law-firms/dealstreet/elp-assists-air-products-india-in-acquiring-office-space-in-vadodara",
+      "Vadodara": "https://www.barandbench.com/amp/story/law-firms/dealstreet/elp-assists-air-products-india-in-acquiring-office-space-in-vadodara"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Airbnb",
+    "url": "https://careers.airbnb.com",
+    "logo": "/logos/airbnb.svg",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/airbnb"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Alembic Real Estate",
+    "url": "https://www.alembicrealestate.com/contact-us",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Construction & real estate",
+    "locations": [
+      "Alembic City",
+      "Vadodara"
+    ],
+    "sources": {
+      "Alembic City": "https://www.alembicrealestate.com/contact-us",
+      "Vadodara": "https://www.alembicrealestate.com/contact-us"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Algoworks",
+    "url": "https://algoworks.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Alight Solutions",
+    "url": "https://alight.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram",
+      "Delhi"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/alight-solutions",
+      "Delhi": "https://gccexplorer.com/gcc/alight-solutions"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Altimetrik",
+    "url": "https://www.altimetrik.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/altimetrik"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Alvarez & Marsal",
+    "url": "https://www.alvarezandmarsal.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/alvarez-marsal"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Amdocs",
+    "url": "https://www.amdocs.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/amdocs"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "American Express",
+    "url": "https://www.americanexpress.com/en-us/careers/",
+    "logo": "/logos/americanexpress.svg",
+    "category": "Payments & fintech",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/american-express"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "American Express Global Business Travel",
+    "url": "https://go.amexgbt.com/home",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Logistics",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/american-express-global-business-travel"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ameriprise Financial",
+    "url": "https://www.ameriprise.com/?cid=LinkedInHome",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram",
+      "Delhi"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/ameriprise-financial",
+      "Delhi": "https://gccexplorer.com/gcc/ameriprise-financial"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "AML Rightsource",
+    "url": "https://www.amlrightsource.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/aml-rightsource"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Andritz",
+    "url": "https://www.andritz.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/andritz"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Aon",
+    "url": "https://www.aon.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "BFSI",
+    "locations": [
+      "Gurugram",
+      "Delhi"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/aon-hewitt",
+      "Delhi": "https://gccexplorer.com/gcc/aon-hewitt"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Appinventiv",
+    "url": "https://appinventiv.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Aptia Group",
+    "url": "https://www.aptia-group.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/aptia-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Aristocrat",
+    "url": "https://www.aristocrat.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Consumer products",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/aristocrat"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Arm",
+    "url": "https://careers.arm.com/",
+    "logo": "/logos/arm.svg",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/arm"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Ascendion",
+    "url": "https://ascendion.com/careers/",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Alembic City",
+      "Vadodara"
+    ],
+    "sources": {
+      "Alembic City": "https://ascendion.com/who-we-are/locations/",
+      "Vadodara": "https://ascendion.com/who-we-are/locations/"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "ASSA ABLOY",
+    "url": "https://www.assaabloy.com/group/en",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Chemicals & materials",
+    "locations": [
+      "Gurugram",
+      "Noida"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/assa-abloy-group",
+      "Noida": "https://gccexplorer.com/gcc/assa-abloy-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "ATC Labs",
+    "url": "https://www.atc-labs.com/about.php",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/atc-labs",
+      "Noida": "https://gccexplorer.com/gcc/atc-labs"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "AtkinsRéalis",
+    "url": "https://www.atkinsrealis.com/en/media/trade-releases/2020/21-04-2020-ap",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional Services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/atkins-member-of-snc-lavalin-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Automation Anywhere",
+    "url": "https://www.automationanywhere.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/automation-anywhere"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Avantor",
+    "url": "https://avantorsciences.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Chemicals & materials",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/avantor"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "AVL",
+    "url": "https://www.avl.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/avl"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Axalta Coating Systems",
+    "url": "https://www.axalta.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Chemicals & Materials",
+    "locations": [
+      "Vadodara",
+      "Gurugram"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/axalta-coating-systems",
+      "Gurugram": "https://gccexplorer.com/gcc/axalta-coating-systems"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Bain & Company",
+    "url": "https://www.bain.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/bain-company"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Bank of America",
+    "url": "https://www.bankofamerica.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "BFSI",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/bank-of-america"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Baxter International",
+    "url": "https://www.baxter.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Healthcare",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/baxter-international-inc"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Bechtel",
+    "url": "https://www.bechtel.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Construction & real estate",
+    "locations": [
+      "Gurugram",
+      "Vadodara",
+      "Alembic City"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/bechtel-corporation",
+      "Vadodara": "https://in.linkedin.com/showcase/alembic-city/",
+      "Alembic City": "https://in.linkedin.com/showcase/alembic-city/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Bio-Rad",
+    "url": "https://www.bio-rad.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/bio-rad"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "BlackRock",
+    "url": "https://careers.blackrock.com",
+    "logo": "/logos/blackrock.png",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/blackrock"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "British Airways",
+    "url": "https://www.britishairways.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Logistics",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/british-airways"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "BT Group",
+    "url": "https://www.bt.com/about",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/bt-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "BUSY Infotech",
+    "url": "https://busy.in/",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://www.innov8.work/blog/?p=2430"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Cadence Design Systems",
+    "url": "https://www.cadence.com/en_US/home.html",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/cadence-design-systems"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Cargill",
+    "url": "https://www.cargill.com/home",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Consumer products",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/cargill"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Carrier",
+    "url": "https://www.carrier.com/carrier/en/worldwide/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/carrier"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "CBRE",
+    "url": "https://www.cbre.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Construction & real estate",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/cbre"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "CDM Smith",
+    "url": "https://www.cdmsmith.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/cdm-smith",
+      "Noida": "https://gccexplorer.com/gcc/cdm-smith"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Chegg",
+    "url": "https://www.chegg.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/chegg"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ciena",
+    "url": "https://www.ciena.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/ciena-corporation"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Civica",
+    "url": "https://www.civica.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/civica"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "CNH",
+    "url": "https://www.cnh.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/cnh"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Cognex",
+    "url": "https://www.cognex.com/company",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/cognex-corporation",
+      "Noida": "https://gccexplorer.com/gcc/cognex-corporation"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Collabera Digital (Integrated with Acsendion)",
+    "url": "https://www.collabera.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/collabera-digital-integrated-with-acsendion"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Collins Aerospace",
+    "url": "https://www.collinsaerospace.com/news/news/2022/12/collins-aerospace-opens-new-engineering-global-operations-center-india",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/collins-aerospace-rtx-business"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Colt Technology Services",
+    "url": "https://www.colt.net/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/colt-technologies-services"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Conduent",
+    "url": "https://www.conduent.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional Services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/conduent"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Crowe",
+    "url": "https://www.crowe.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/crowe",
+      "Noida": "https://gccexplorer.com/gcc/crowe"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Cvent",
+    "url": "https://www.cvent.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/cvent"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "D. E. Shaw & Co.",
+    "url": "https://www.deshaw.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/de-shaw-co"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Daikin",
+    "url": "https://www.daikin.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/daikin"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "DAMAC Group",
+    "url": "https://www.damacgroup.com/en/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Construction & real estate",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/damac-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Danone",
+    "url": "https://www.danone.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Consumer products",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/danone"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Delta Electronics",
+    "url": "https://www.deltaww.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/delta-electronics"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Denso",
+    "url": "https://www.denso.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram",
+      "Delhi"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/denso",
+      "Delhi": "https://gccexplorer.com/gcc/denso"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Diageo",
+    "url": "https://diageo.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Consumer products",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/diageo"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "DP World",
+    "url": "https://www.dpworld.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Logistics",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/dp-world"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "DuPont",
+    "url": "https://www.dupont.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Chemicals & materials",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/dupont"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Dyson",
+    "url": "https://www.dyson.in/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/dyson"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ebix",
+    "url": "https://www.ebix.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/ebix"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Egon Zehnder",
+    "url": "https://www.egonzehnder.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/egon-zehnder"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Eightfold AI",
+    "url": "https://eightfold.ai/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://gccexplorer.com/gcc/eightfold-ai"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Elevance Health",
+    "url": "https://www.legato.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "BFSI",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/legato-health-technologies-carelon-global-solutions"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Encore Capital Group",
+    "url": "https://www.encorecapital.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/encore-capital-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ericsson",
+    "url": "https://ericsson.com/en/careers",
+    "logo": "/logos/ericsson.svg",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/ericsson"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Esri",
+    "url": "https://www.esri.com/en-us/about/about-esri",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/esri"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "ETS",
+    "url": "https://www.etsindia.org/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/ets"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Euronext",
+    "url": "https://www.euronext.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/euronext"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Evalueserve",
+    "url": "https://www.evalueserve.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/evalueserve"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "EXFO",
+    "url": "https://www.exfo.com/en/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/exfo"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Expedia",
+    "url": "https://careers.expediagroup.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Logistics",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/expedia"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Fareportal",
+    "url": "https://www.fareportal.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Logistics",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/fareportal"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "FEV",
+    "url": "https://www.fev.com/en/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/fev"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "FIS",
+    "url": "https://careers.fisglobal.com/us/en",
+    "logo": "/logos/fis.png",
+    "category": "Payments & fintech",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/fis"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Fluence",
+    "url": "https://fluenceenergy.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/fluence"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Fluor",
+    "url": "https://www.fluor.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram",
+      "Vadodara"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/fluor",
+      "Vadodara": "https://gccexplorer.com/gcc/fluor"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ford",
+    "url": "https://corporate.ford.com/careers",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & Automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/ford"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Fractal",
+    "url": "https://fractal.ai/careers",
+    "logo": "/logos/fractal.png",
+    "category": "Product",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/fractal"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Fresenius Kabi",
+    "url": "https://www.fresenius-kabi.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Healthcare",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/fresenius-kabi"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Frigoglass",
+    "url": "https://www.frigoglass.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/frigoglass"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Gartner",
+    "url": "https://www.gartner.com/en",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/gartner"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "General Dynamics",
+    "url": "https://www.generaldynamics.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/general-dynamics"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "General Motors",
+    "url": "https://www.gm.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/general-motors-company"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Genpact",
+    "url": "https://www.genpact.com/careers",
+    "logo": "/logos/genpact.png",
+    "category": "IT services",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/genpact"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Giesecke+Devrient",
+    "url": "https://www.gi-de.com/en/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Gurugram"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/gieseckedevrient",
+      "Gurugram": "https://gccexplorer.com/gcc/gieseckedevrient"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Glencore",
+    "url": "https://www.glencore.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Energy",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/glencore"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "GlobalLogic",
+    "url": "https://www.globallogic.com/careers/",
+    "logo": "/logos/globallogic.png",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/globallogic"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Haier Group",
+    "url": "https://www.haier.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/haier-group",
+      "Noida": "https://gccexplorer.com/gcc/haier-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "HEERU",
+    "url": "https://in.linkedin.com/company/heerugroup",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Alembic City",
+      "Vadodara"
+    ],
+    "sources": {
+      "Alembic City": "https://in.linkedin.com/showcase/alembic-city/",
+      "Vadodara": "https://in.linkedin.com/showcase/alembic-city/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "HEICO",
+    "url": "https://www.heico.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/heico"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Hexagon",
+    "url": "https://hexagon.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/hexagon"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Hilti",
+    "url": "https://www.hilti.group/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/hilti"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Hitachi Vantara",
+    "url": "https://www.hitachivantara.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/hitachi-vantara"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Honda",
+    "url": "https://global.honda/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/honda"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Honeywell Technologies",
+    "url": "https://www.honeywell.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & Automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/honeywell"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Hyundai",
+    "url": "https://www.hyundai.com/worldwide/en",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/hyundai"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Hyundai MOBIS",
+    "url": "https://www.mobis.com/en/index.do",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/hyundai-mobis"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "IDEMIA",
+    "url": "https://www.idemia.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/idemia",
+      "Noida": "https://gccexplorer.com/gcc/idemia"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Impetus",
+    "url": "https://www.impetus.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Gurugram"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/impetus",
+      "Gurugram": "https://gccexplorer.com/gcc/impetus"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Infogain",
+    "url": "https://infogain.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ingenico",
+    "url": "https://www.ingenico.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/ingenico",
+      "Noida": "https://gccexplorer.com/gcc/ingenico"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "InnovationM",
+    "url": "https://innovationm.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Insight",
+    "url": "https://www.insight.com/en_US/home.html",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Retail",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/insight"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Intact Financial",
+    "url": "https://www.intactfc.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/intact-financial-corporation"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Irdeto",
+    "url": "https://www.irdeto.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/irdeto",
+      "Noida": "https://gccexplorer.com/gcc/irdeto"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "iSON Technologies",
+    "url": "https://www.isontechnologies.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/ison-technologies",
+      "Noida": "https://gccexplorer.com/gcc/ison-technologies"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "ITT",
+    "url": "https://www.itt.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & Automotive",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/itt-inc"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "ITW",
+    "url": "https://jobs.itw.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/itw"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "JLL",
+    "url": "https://www.jll.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Construction & real estate",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/jll"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "KBR",
+    "url": "https://www.kbr.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/kbr-inc"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Kearney",
+    "url": "https://www.kearney.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/kearney"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Keysight Technologies",
+    "url": "https://www.keysight.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/keysight-technologies"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "KKR",
+    "url": "https://www.kkr.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/kkr"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Koenig Solutions",
+    "url": "https://www.koenig-solutions.com/",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://www.innov8.work/blog/?p=2430"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Kohler",
+    "url": "https://www.kohlercompany.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Chemicals & materials",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/kohler"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Korn Ferry",
+    "url": "https://www.kornferry.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/korn-ferry"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "KPMG",
+    "url": "https://kpmg.com/in/en/services/kpmg-global-services.html",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional Services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/kpmg"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Kyndryl",
+    "url": "https://www.kyndryl.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Gurugram"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/kyndryl",
+      "Gurugram": "https://gccexplorer.com/gcc/kyndryl"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Landis+Gyr",
+    "url": "https://www.landisgyr.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/landisgyr",
+      "Noida": "https://gccexplorer.com/gcc/landisgyr"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "LG Electronics",
+    "url": "https://www.lg.com/in/about-lg/careers/",
+    "logo": "/logos/lgelectronics.png",
+    "category": "MNC / GCC",
+    "sector": "Industrial & Automotive",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://gccexplorer.com/gcc/lg-electronics"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Macquarie Group",
+    "url": "https://www.macquarie.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/macquarie-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Magnit",
+    "url": "https://magnitglobal.com/us/en/home.html",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional Services",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/magnit"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "MaMo TechnoLabs",
+    "url": "https://mamotechnolabs.com/careers",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://mamotechnolabs.com/careers"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "MapmyIndia",
+    "url": "https://about.mappls.com/careers",
+    "logo": "/logos/mapmyindia.png",
+    "category": "Startups",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://www.innov8.work/blog/?p=2430"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Marelli",
+    "url": "https://www.marelli.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/marelli"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Mastercard",
+    "url": "https://careers.mastercard.com/",
+    "logo": "/logos/mastercard.svg",
+    "category": "Payments & fintech",
+    "sector": "BFSI",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/mastercard"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "MediaTek",
+    "url": "https://www.mediatek.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/mediatek"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Megh Technologies",
+    "url": "https://www.meghtechnologies.com/careers/",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://www.meghtechnologies.com/careers/"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "MetLife",
+    "url": "https://www.metlife.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "BFSI",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/metlife"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Metso",
+    "url": "https://www.metso.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & Automotive",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/metso"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Mobiloitte",
+    "url": "https://mobiloitte.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Moody's",
+    "url": "https://www.moodys.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/moodys-corporation"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "National Australia Bank",
+    "url": "https://www.nab.com.au/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/national-australia-bank-nab"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "NatWest",
+    "url": "https://www.natwest.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "BFSI",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/natwest"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Nestlé R&D",
+    "url": "https://www.nestle.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Consumer products",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/nestl-rd"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Newgen Software",
+    "url": "https://newgensoft.com/company/careers/",
+    "logo": "/logos/newgensoftware.png",
+    "category": "Product",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://www.innov8.work/blog/?p=2430"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "News Corp",
+    "url": "https://www.newscorp.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/news-corp"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "NVIDIA",
+    "url": "https://www.nvidia.com/en-in/archive/careers-old/",
+    "logo": "/logos/nvidia.svg",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/nvidia"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "NXP Semiconductors",
+    "url": "https://www.nxp.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://gccexplorer.com/gcc/nxp-semiconductors"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "OakNorth",
+    "url": "https://www.oaknorth.co.uk/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/oaknorth"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ogilvy",
+    "url": "https://www.ogilvy.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/ogilvy"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Omron Automation",
+    "url": "https://automation.omron.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/omron-automation"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Oracle",
+    "url": "https://www.oracle.com/careers/",
+    "logo": "/logos/oracle.png",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram",
+      "Noida"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/oracle",
+      "Noida": "https://gccexplorer.com/gcc/oracle"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Orange",
+    "url": "https://www.orange-business.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/orange"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Pearson",
+    "url": "https://plc.pearson.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/pearson"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Pentair",
+    "url": "https://www.pentair.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/pentair",
+      "Noida": "https://gccexplorer.com/gcc/pentair"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "PepsiCo",
+    "url": "https://www.pepsico.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Consumer products",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/pepsico"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Petrofac",
+    "url": "https://www.petrofac.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/petrofac"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Piaggio Group",
+    "url": "https://www.piaggiogroup.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/piaggio-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Pioneer",
+    "url": "https://global.pioneer/en/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/pioneer-corporation"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "PMC Commerce & Technology Services",
+    "url": "https://alembiccity.com/pmc-signs-lease-at-alembic-city-a-milestone-in-our-commercial-journey/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Alembic City",
+      "Vadodara"
+    ],
+    "sources": {
+      "Alembic City": "https://alembiccity.com/pmc-signs-lease-at-alembic-city-a-milestone-in-our-commercial-journey/",
+      "Vadodara": "https://alembiccity.com/pmc-signs-lease-at-alembic-city-a-milestone-in-our-commercial-journey/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Protiviti",
+    "url": "https://www.protiviti.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/protiviti"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Publicis Sapient",
+    "url": "https://publicissapient.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional Services",
+    "locations": [
+      "Delhi",
+      "Gurugram"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/publicis-sapient",
+      "Gurugram": "https://gccexplorer.com/gcc/publicis-sapient"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "R Systems",
+    "url": "https://rsystems.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "RailTel",
+    "url": "https://www.railtel.in/",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://www.innov8.work/blog/?p=2430"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Ramboll",
+    "url": "https://ramboll.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/ramboll"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Rio Tinto",
+    "url": "https://www.riotinto.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Energy",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/rio-tinto"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Rishabh Software",
+    "url": "https://www.rishabhsoft.com/careers",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://www.rishabhsoft.com/about-us"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "SAP",
+    "url": "https://jobs.sap.com/",
+    "logo": "/logos/sap.svg",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/sap"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Saxo Bank",
+    "url": "https://www.home.saxo/?cmpid=social_organic-linkedin-global_company_page_cta",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/saxo-bank"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Siemens Energy",
+    "url": "https://www.siemens-energy.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/siemens-energy"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Sitel Group (rebranded to Foundever)",
+    "url": "https://www.foundever.com/?utm_medium=Organic&utm_source=LinkedIn&utm_campaign=BrandAwareness&utm_content=ButtonLinkedIn",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/sitel-group-rebranded-to-foundever"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Sopra Steria",
+    "url": "https://www.soprasteria.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/sopra-steria"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Sprinklr",
+    "url": "https://www.sprinklr.com/careers/",
+    "logo": "/logos/sprinklr.png",
+    "category": "Product",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/sprinklr"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "STMicroelectronics",
+    "url": "https://www.st.com/?src=linkedin",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/stmicroelectronics",
+      "Noida": "https://gccexplorer.com/gcc/stmicroelectronics"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Stripe",
+    "url": "https://stripe.com/in/careers",
+    "logo": "/logos/stripe.svg",
+    "category": "Payments & fintech",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/stripe"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Stryker",
+    "url": "https://www.stryker.com/us/en/index.html",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Healthcare",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/stryker"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Successive Digital",
+    "url": "https://successive.tech",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Sun Life",
+    "url": "https://www.sunlife.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/sun-life"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Suzuki",
+    "url": "https://www.suzukimotorcycle.co.in/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/suzuki"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Syneos Health",
+    "url": "https://www.syneoshealth.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Healthcare",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/syneos-health"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Tavant",
+    "url": "https://www.tavant.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/tavant",
+      "Noida": "https://gccexplorer.com/gcc/tavant"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "TD SYNNEX",
+    "url": "https://www.tdsynnex.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Retail",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/td-synnex"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "TechAhead",
+    "url": "https://techaheadcorp.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Technip Energies",
+    "url": "https://www.ten.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/technip-energies"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Telenity",
+    "url": "https://www.telenity.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/telenity",
+      "Noida": "https://gccexplorer.com/gcc/telenity"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Teleperformance",
+    "url": "https://teleperformance.com/en-us/contact-us/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/teleperformance"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Telus International",
+    "url": "https://www.telusinternational.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional Services",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/telus-international",
+      "Noida": "https://gccexplorer.com/gcc/telus-international"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Thales",
+    "url": "https://www.thalesgroup.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/thales-digital-identity-and-security"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "The Judge Group",
+    "url": "https://www.judge.com/?&utm_source=linkedin.com&utm_medium=social&utm_channel=social",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/the-judge-group",
+      "Noida": "https://gccexplorer.com/gcc/the-judge-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Thiess",
+    "url": "https://thiess.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Energy",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/thiess-part-of-cimic-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "TO THE NEW",
+    "url": "https://tothenew.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Torry Harris Integration Solutions",
+    "url": "https://www.torryharris.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/torry-harris-integration-solutions"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Toyota",
+    "url": "https://global.toyota/en/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/toyota"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Tronologic",
+    "url": "https://tronologic.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Turing",
+    "url": "https://turing.com/s/wY0xCJ",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/turing"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "UKG",
+    "url": "https://www.ukg.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/ukg-ultimate-kronos-group"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "United Airlines",
+    "url": "https://ir.united.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Logistics",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/united-airlines-holdings"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "UnitedHealth Group",
+    "url": "https://www.optum.com/",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "BFSI",
+    "locations": [
+      "Gurugram",
+      "Delhi"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/united-health-group-optum",
+      "Delhi": "https://gccexplorer.com/gcc/united-health-group-optum"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Veradigm",
+    "url": "https://veradigm.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/veradigm-previously-allscripts"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "voestalpine Böhler Welding",
+    "url": "https://www.voestalpine.com/welding/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/voestalpine-bhler-welding"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "voestalpine Railway Systems",
+    "url": "https://www.voestalpine.com/railway-systems/en/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/voestalpine-railway-systems"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Volkswagen",
+    "url": "https://www.volkswagen-group.com/en/career-16057",
+    "logo": "/logos/volkswagen.svg",
+    "category": "MNC / GCC",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/volkswagen"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Walmart Global Tech",
+    "url": "https://careers.walmart.com/technology",
+    "logo": "/logos/walmartglobaltech.png",
+    "category": "MNC / GCC",
+    "sector": "Retail & Wholesale",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/walmart-global-tech"
+    },
+    "kind": "career"
+  },
+  {
+    "name": "Webkul",
+    "url": "https://webkul.com",
+    "logo": "",
+    "category": "IT services",
+    "sector": "Technology",
+    "locations": [
+      "Noida"
+    ],
+    "sources": {
+      "Noida": "https://tronologic.com/blog/best-it-companies-in-noida/"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "WM",
+    "url": "https://www.wm.com/?cmp=OSN-LI-Static_Button-ALL-ORGANIC-Business-Custom_Button-Platform_URL-Undefined",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Energy",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/waste-management-wm"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Wolters Kluwer",
+    "url": "https://www.wolterskluwer.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/wolters-kluwer"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Worley",
+    "url": "https://www.worley.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/worley"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "WPP",
+    "url": "https://www.wpp.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Telecom & media",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/wpp"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "WSP",
+    "url": "https://www.wsp.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Delhi"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/wsp"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "WTW",
+    "url": "https://www.wtwco.com/en-in",
+    "logo": "",
+    "category": "Banking & finance",
+    "sector": "Banking & finance",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/willis-towers-watson"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Xceedance",
+    "url": "https://www.xceedance.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Professional services",
+    "locations": [
+      "Gurugram",
+      "Delhi"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/xceedance",
+      "Delhi": "https://gccexplorer.com/gcc/xceedance"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Xebia",
+    "url": "https://www.xebia.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/xebia"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Xylem",
+    "url": "https://www.xylem.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & Automotive",
+    "locations": [
+      "Vadodara"
+    ],
+    "sources": {
+      "Vadodara": "https://gccexplorer.com/gcc/xylem"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Yamaha Motor",
+    "url": "https://www.yamaha-motor-india.com/",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Industrial & automotive",
+    "locations": [
+      "Delhi",
+      "Noida"
+    ],
+    "sources": {
+      "Delhi": "https://gccexplorer.com/gcc/yamaha-motor",
+      "Noida": "https://gccexplorer.com/gcc/yamaha-motor"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Yum! Brands",
+    "url": "https://www.yum.com/wps/portal/yumbrands/Yumbrands/careers/yum-digital-tech",
+    "logo": "",
+    "category": "Other sectors",
+    "sector": "Retail",
+    "locations": [
+      "Gurugram"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/yum-brands"
+    },
+    "kind": "website"
+  },
+  {
+    "name": "Zinnia",
+    "url": "https://zinnia.com/",
+    "logo": "",
+    "category": "MNC / GCC",
+    "sector": "Technology",
+    "locations": [
+      "Gurugram",
+      "Delhi"
+    ],
+    "sources": {
+      "Gurugram": "https://gccexplorer.com/gcc/zinnia",
+      "Delhi": "https://gccexplorer.com/gcc/zinnia"
+    },
+    "kind": "website"
+  }
+]
