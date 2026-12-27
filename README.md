@@ -1,6 +1,6 @@
 # JobTrack
 
-JobTrack is a browser-based job application tracker presented as a searchable spreadsheet. It brings company career links, application status, dates, locations, and personal notes into one place.
+JobTrack is a cloud-backed job application tracker presented as a searchable spreadsheet. It brings company career links, application status, dates, locations, and personal notes into one place.
 
 ## Features
 
@@ -10,9 +10,11 @@ JobTrack is a browser-based job application tracker presented as a searchable sp
 - Open a company link, update application status, choose dates, and edit notes directly in the sheet.
 - Add, edit, and remove companies. Upload an optional custom logo.
 - Switch between light and dark themes.
-- Save the sheet and theme in browser localStorage.
+- Sign in with email and password.
+- Save each user's sheet in Supabase Postgres with row-level security.
+- Keep a local browser cache for faster display and first sign-in migration.
 
-A fresh browser profile starts with about 570 company records. This includes a curated India-wide directory and city-linked records. The directory is useful for discovery and does not represent every employer or confirm current job openings. Some company links lead to a general company or public profile page. Check the company site for current roles.
+A fresh user starts with the current company directory, which includes a curated India-wide list and city-linked records. On first sign-in, the app imports the current browser sheet if Supabase has no rows for that user. Each user's cloud records are scoped to their account. The directory is useful for discovery and does not represent every employer or confirm current job openings. Some company links lead to a general company or public profile page. Check the company site for current roles.
 
 ## Technology
 
@@ -20,11 +22,24 @@ A fresh browser profile starts with about 570 company records. This includes a c
 - Vite for local development and production builds.
 - Tailwind CSS v4 with custom CSS for layout, tables, responsive behavior, and themes.
 - Lucide React for interface icons.
-- Browser localStorage for persistence. There is no backend, database, or authentication service.
+- Supabase Auth for email and password sign-in.
+- Supabase Postgres for application records, protected by Row Level Security.
+- Browser localStorage for a per-user cache and migration from the earlier local-only sheet.
 
 ## Run locally
 
-Install Node.js, then open PowerShell in the project folder and run:
+Install Node.js, then create a local environment file named `.env.local` beside `package.json`. Use your Supabase project URL and publishable key:
+
+```env
+VITE_SUPABASE_URL=https://your-project.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=your-publishable-key
+```
+
+The local environment file is ignored by Git. Never add a Supabase secret or service-role key to a browser app.
+
+In Supabase, open **Authentication → URL Configuration** and add your local app URL (for example, `http://127.0.0.1:5173/**`) to the allowed redirect URLs. After deployment, add the deployed site URL there as well so confirmation emails can return to JobTrack.
+
+Open PowerShell in the project folder and run:
 
 ```powershell
 npm install
@@ -40,11 +55,14 @@ npm run build
 npm run preview
 ```
 
-The production files are written to `dist/`. The project can be deployed as a static Vite site. Vercel detects Vite automatically. Use `npm run build` as the build command and `dist` as the output directory.
+The production files are written to `dist/`. The project can be deployed as a static Vite site. Vercel detects Vite automatically. Use `npm run build` as the build command and `dist` as the output directory. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` to the Vercel project's environment variables, then redeploy.
 
 ## How the app is organized
 
-- `src/main.tsx` renders the page, handles search and filters, and manages company edits and theme changes.
+- `src/main.tsx` renders the page, handles search and filters, and manages company edits, authentication state, database loading, and saving.
+- `src/AuthGate.tsx` provides email sign-up and sign-in.
+- `src/lib/supabase.ts` creates the browser Supabase client from Vite environment variables.
+- `supabase/schema.sql` documents the table and Row Level Security policies for a new Supabase project.
 - `src/sheet.ts` defines row types, status values, localStorage loading, and migration from earlier JobTrack sheet formats.
 - `src/catalog.ts` groups the company directory into categories.
 - `src/companies.ts` contains the base company directory.
@@ -55,11 +73,13 @@ The production files are written to `dist/`. The project can be deployed as a st
 
 ## Data and persistence
 
-Each company row stores an ID, name, career URL, category, status, date, and notes. It can also store a custom logo and one or more location tags. The sheet is saved as JSON under the `jobtrack-sheet-v3` localStorage key. The theme has a separate key.
+Each company row stores an ID, user ID, name, career URL, category, status, date, and notes. It can also store a custom logo and one or more location tags. Supabase stores the rows in `public.applications`. Row Level Security policies compare `user_id` to the signed-in user's `auth.uid()` for select, insert, update, and delete.
 
-When the new sheet format is opened in a browser containing an earlier JobTrack format, the app imports the existing company and application information, then adds the expanded directory. Existing custom links, statuses, dates, and notes are kept during migration.
+For a new Supabase project, run `supabase/schema.sql` in the SQL Editor. Do not rerun it on a project with different application columns without reviewing the existing schema first.
 
-This local-first design makes the project easy to run without setting up a server. It also means there is no shared account, remote backup, or cross-device sync. A future multi-device version would need an API, a database, and user authentication.
+When a user signs in and their database has no rows, the app imports the existing browser sheet, then saves it under that user's account. If Supabase already has rows for that user, those cloud rows load instead. The browser keeps a per-user cache under a user-specific localStorage key.
+
+The browser communicates with Supabase using the publishable key and the signed-in user's session. Row Level Security is what limits access to the user's own records. Do not use a service-role key in this frontend.
 
 ## Interview walkthrough
 
@@ -79,13 +99,13 @@ The app builds a searchable string from each row’s company name, URL, category
 
 React state is the working copy while the page is open. An effect writes changes as JSON to localStorage. On startup, the app reads and validates saved rows, then falls back to the company catalog when no saved sheet is available. The data stays in the current browser profile.
 
-### “Why use localStorage?”
+### “Why use Supabase?”
 
-It keeps this prototype simple to run and requires no backend setup. The trade-off is that data is tied to one browser profile and is not shared or backed up on a server. For a production version with accounts or sync, I would add an API and database, then keep the current sheet UI as the client.
+It provides hosted Postgres and authentication without requiring this project to run its own server. Row Level Security keeps each user's application rows private. The trade-offs include dependence on the hosted service and the need to configure keys, authentication settings, database policies, and backups carefully.
 
 ### “How would you improve it next?”
 
-Possible next steps include editable interview dates, CSV export and import, stronger validation, duplicate-company warnings, and cloud sync. Prioritize them based on user needs and protect existing local data during any storage changes.
+Possible next steps include editable interview dates, CSV export and import, stronger validation, duplicate-company warnings, and moving uploaded logo files into Supabase Storage. Prioritize them based on user needs and protect existing data during storage changes.
 
 ## Company directory sources
 

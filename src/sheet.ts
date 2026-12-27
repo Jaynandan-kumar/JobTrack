@@ -41,6 +41,29 @@ function isRow(value: unknown): value is SheetRow {
     typeof r.status === 'string' && statuses.includes(r.status as Status) &&
     typeof r.date === 'string' && typeof r.notes === 'string' && categories.includes(r.category as Category)
 }
+export function freshSheet(): SheetRow[] {
+  const rows: SheetRow[] = []
+  const seen = new Set<string>()
+  for (const entry of catalog) {
+    const key = normalize(entry.name)
+    if (seen.has(key)) continue
+    seen.add(key)
+    const location = locationNames.get(key)
+    rows.push({
+      id: makeId(), company: entry.name, url: companyAssets[entry.name]?.url || entry.url,
+      category: entry.category, status: 'Not applied', date: '', notes: '',
+      ...(location ? { locations: location.locations, locationSources: location.sources } : {}),
+    })
+  }
+  for (const entry of locationEntries) {
+    const key = normalize(entry.name)
+    if (seen.has(key)) continue
+    seen.add(key)
+    rows.push({ id: makeId(), company: entry.name, url: entry.url, category: entry.category,
+      status: 'Not applied', date: '', notes: '', locations: entry.locations, locationSources: entry.sources })
+  }
+  return rows
+}
 type PreviousRow = Omit<SheetRow, 'category'> & { category?: Category }
 function expandSheet(previous: PreviousRow[]): SheetRow[] {
   const seen = new Set(previous.map(row => normalize(row.company)))

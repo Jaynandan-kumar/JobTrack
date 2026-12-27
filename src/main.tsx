@@ -1,20 +1,41 @@
-import React, { useEffect, useMemo, useState } from 'react'
+import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   BookOpen, BriefcaseBusiness, CalendarDays, CheckCircle2, ChevronDown, ChevronLeft,
-  ChevronRight, ExternalLink, Moon, Pencil, Plus, Search, Sun, UsersRound, X,
+  ChevronRight, ExternalLink, LoaderCircle, LogOut, Moon, Pencil, Plus, Search, Sun, UsersRound, X,
 } from 'lucide-react'
-import { companyAssets, locationEntries, loadSheet, makeId, sheetKey, statuses, validUrl, type SheetRow, type Status } from './sheet'
+import { companyAssets, freshSheet, locationEntries, loadSheet, makeId, sheetKey, statuses, validUrl, type SheetRow, type Status } from './sheet'
 import { categories, type Category } from './catalog'
+import { supabase } from './lib/supabase'
+import { AuthGate } from './AuthGate'
 import './styles.css'
 
 const pageSize = 20
 const themeKey = 'jobtrack-sheet-theme'
+const cloudOwnerKey = 'jobtrack-cloud-owner'
 const submitted = (status: Status) => ['Applied', 'Interviewing', 'Offer', 'Rejected'].includes(status)
 const assetsByName = new Map(Object.entries(companyAssets).map(([name, asset]) => [name.toLowerCase(), asset]))
 const locationsByName = new Map(locationEntries.map(entry => [entry.name.toLowerCase(), entry]))
 const assetFor = (name: string) => assetsByName.get(name.trim().toLowerCase()) || locationsByName.get(name.trim().toLowerCase())
 const locationNamesFor = (name: string) => locationsByName.get(name.trim().toLowerCase())
+type DatabaseRow = {
+  id: string; company: string; career_url: string; category: Category; status: Status
+  application_date: string | null; notes: string; locations: string[] | null; logo_data: string | null
+}
+const fromDatabase = (value: DatabaseRow): SheetRow => {
+  const location = locationNamesFor(value.company)
+  return {
+    id: value.id, company: value.company, url: value.career_url || '', category: value.category,
+    status: value.status, date: value.application_date || '', notes: value.notes || '',
+    locations: value.locations || [], ...(value.logo_data ? { logoData: value.logo_data } : {}),
+    ...(location ? { locationSources: location.sources } : {}),
+  }
+}
+const toDatabase = (row: SheetRow, userId: string) => ({
+  id: row.id, user_id: userId, company: row.company, career_url: row.url, category: row.category,
+  status: row.status, application_date: row.date || null, notes: row.notes,
+  locations: row.locations || [], logo_data: row.logoData || null, updated_at: new Date().toISOString(),
+})
 function CompanyLogo({ name, customLogo }: { name: string; customLogo?: string }) {
   const logo = customLogo || assetFor(name)?.logo
   const [failed, setFailed] = useState(false)
@@ -25,6 +46,12 @@ function CompanyLogo({ name, customLogo }: { name: string; customLogo?: string }
 
 function App() {
   const [rows, setRows] = useState<SheetRow[]>(loadSheet)
+  const [user, setUser] = useState<Awaited<ReturnType<typeof supabase.auth.getUser>>['data']['user']>(null)
+  const [authLoading, setAuthLoading] = useState(true)
+  const [cloudReady, setCloudReady] = useState(false)
+  const [cloudStatus, setCloudStatus] = useState('Connecting…')
+  const [cloudRetry, setCloudRetry] = useState(0)
+  const syncSnapshot = useRef(new Map<string, string>())
   const [dark, setDark] = useState(() => {
     try { return localStorage.getItem(themeKey) === 'dark' } catch { return false }
   })
@@ -39,9 +66,113 @@ function App() {
   const [confirmDelete, setConfirmDelete] = useState(false)
   const [storageError, setStorageError] = useState(false)
   useEffect(() => {
-    try { localStorage.setItem(sheetKey, JSON.stringify(rows)); setStorageError(false) }
-    catch { setStorageError(true) }
-  }, [rows])
+    let active = true
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (!active) return
+      setUser(session?.user ?? null)
+      setAuthLoading(false)
+    })
+    void supabase.auth.getSession().then(({ data, error: sessionError }) => {
+      if (!active) return
+      if (sessionError) setCloudStatus(sessionError.message)
+      setUser(data.session?.user ?? null)
+      setAuthLoading(false)
+    })
+    return () => { active = false; subscription.unsubscribe() }
+  }, [])
+  useEffect(() => {
+    if (!user) {
+      setCloudReady(false)
+      syncSnapshot.current = new Map()
+      return
+    }
+    let active = true
+    setCloudReady(false); setCloudStatus('Loading your sheet…')
+    const loadCloudSheet = async () => {
+      const { data, error: queryError } = await supabase.from('applications').select(
+        'id,company,career_url,category,status,application_date,notes,locations,logo_data',
+      ).eq('user_id', user.id).order('company')
+      if (queryError) throw queryError
+      if (!active) return
+      if (data?.length) {
+        const nextRows = (data as DatabaseRow[]).map(fromDatabase)
+        setRows(nextRows)
+        syncSnapshot.current = new Map(nextRows.map(row => [row.id, JSON.stringify(row)]))
+        try { localStorage.setItem(cloudOwnerKey, user.id) } catch { /* Cloud data remains available. */ }
+        setCloudStatus('Synced')
+        setCloudReady(true)
+        return
+      }
+      let seedRows: SheetRow[]
+      let cached: unknown = null
+      try {
+        const cachedText = localStorage.getItem(`${sheetKey}:${user.id}`)
+        cached = cachedText ? JSON.parse(cachedText) : null
+      } catch { cached = null }
+      let owner = ''
+      try { owner = localStorage.getItem(cloudOwnerKey) || '' } catch { owner = '' }
+      if (Array.isArray(cached) && cached.every(row => row && typeof row.id === 'string' && typeof row.company === 'string')) {
+        seedRows = cached as SheetRow[]
+      } else if (!owner) {
+        seedRows = loadSheet()
+      } else {
+        seedRows = freshSheet()
+      }
+      if (!active) return
+      for (let start = 0; start < seedRows.length; start += 100) {
+        const chunk = seedRows.slice(start, start + 100)
+        const { error: insertError } = await supabase.from('applications').insert(chunk.map(row => toDatabase(row, user.id)))
+        if (insertError) throw insertError
+        if (!active) return
+      }
+      setRows(seedRows)
+      syncSnapshot.current = new Map(seedRows.map(row => [row.id, JSON.stringify(row)]))
+      try {
+        localStorage.setItem(cloudOwnerKey, user.id)
+        localStorage.setItem(`${sheetKey}:${user.id}`, JSON.stringify(seedRows))
+      } catch { /* The database stays the source of truth. */ }
+      setCloudStatus('Synced')
+      setCloudReady(true)
+    }
+    void loadCloudSheet().catch(error => {
+      if (!active) return
+      setCloudStatus(error instanceof Error ? error.message : 'Could not load your database sheet.')
+      setCloudReady(false)
+    })
+    return () => { active = false }
+  }, [user, cloudRetry])
+  useEffect(() => {
+    if (!user || !cloudReady) return
+    try {
+      localStorage.setItem(`${sheetKey}:${user.id}`, JSON.stringify(rows))
+      setStorageError(false)
+    } catch { setStorageError(true) }
+  }, [rows, user, cloudReady])
+  useEffect(() => {
+    if (!user || !cloudReady) return
+    const next = new Map(rows.map(row => [row.id, JSON.stringify(row)]))
+    const changed = rows.filter(row => syncSnapshot.current.get(row.id) !== next.get(row.id))
+    const removed = [...syncSnapshot.current.keys()].filter(id => !next.has(id))
+    if (!changed.length && !removed.length) return
+    setCloudStatus('Saving…')
+    const timer = window.setTimeout(() => {
+      void (async () => {
+        if (changed.length) {
+          const { error: saveError } = await supabase.from('applications')
+            .upsert(changed.map(row => toDatabase(row, user.id)), { onConflict: 'id' })
+          if (saveError) throw saveError
+        }
+        if (removed.length) {
+          const { error: deleteError } = await supabase.from('applications')
+            .delete().eq('user_id', user.id).in('id', removed)
+          if (deleteError) throw deleteError
+        }
+        syncSnapshot.current = next
+        setCloudStatus('Saved')
+      })().catch(error => setCloudStatus(error instanceof Error ? `Save failed: ${error.message}` : 'Save failed.'))
+    }, 500)
+    return () => window.clearTimeout(timer)
+  }, [rows, user, cloudReady])
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? 'dark' : 'light'
     try { localStorage.setItem(themeKey, dark ? 'dark' : 'light') } catch { /* Storage may be disabled. */ }
@@ -110,15 +241,27 @@ function App() {
     setEditor(null)
   }
   const editing = editor && editor !== 'new' ? editor : undefined
+  if (authLoading) return <main className="cloud-loading"><LoaderCircle size={24} className="loading-spin" /><p>Connecting to JobTrack…</p></main>
+  if (!user) return <AuthGate />
+  if (!cloudReady) return <main className="cloud-loading"><LoaderCircle size={24} className="loading-spin" />
+    <h1>Loading your JobTrack sheet</h1><p>{cloudStatus}</p>
+    {cloudStatus !== 'Loading your sheet…' && cloudStatus !== 'Connecting…' && <button className="add-button" onClick={() => setCloudRetry(value => value + 1)}>Try again</button>}
+    <button className="auth-switch" onClick={() => void supabase.auth.signOut()}>Sign out</button>
+  </main>
   return <main className="sheet-page">
     <header className="sheet-header">
       <div>
         <div className="title-line"><h1>JobTrack Application Sheet</h1><span className="tag">Personal</span></div>
         <p className="intro">Explore product companies, MNCs, payments companies and startups. Track career links, application statuses, dates and notes in one sheet.</p>
       </div>
-      <button className="theme-button" aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'} title={dark ? 'Light mode' : 'Dark mode'} onClick={() => setDark(!dark)}>
-        {dark ? <Sun size={20} /> : <Moon size={20} />}
-      </button>
+      <div className="header-actions"><span className={`cloud-indicator ${cloudStatus.startsWith('Save failed') ? 'cloud-error' : ''}`} title={cloudStatus}>
+        <i />{cloudStatus.startsWith('Save failed') ? 'Save error' : cloudStatus}
+      </span><span className="signed-in-email">{user.email}</span>
+        <button className="theme-button" aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'} title={dark ? 'Light mode' : 'Dark mode'} onClick={() => setDark(!dark)}>
+          {dark ? <Sun size={20} /> : <Moon size={20} />}
+        </button>
+        <button className="signout-button" onClick={() => void supabase.auth.signOut()}><LogOut size={15} /> Sign out</button>
+      </div>
     </header>
     <section className="summary" aria-label="Application summary">
       {[
@@ -157,7 +300,9 @@ function App() {
           {['All locations', 'Alembic City', 'Vadodara', 'Gurugram', 'Noida', 'Delhi'].map(city => <option key={city}>{city}</option>)}
         </select>
       </div>
-      {storageError && <p className="storage-warning" role="alert">Browser storage is unavailable. Changes may not be saved.</p>}
+      {(storageError || cloudStatus.startsWith('Save failed')) && <p className="storage-warning" role="alert">
+        {storageError ? 'Browser cache is unavailable.' : cloudStatus}. Your changes remain in the sheet and will retry when you edit again.
+      </p>}
       <div className="table-wrap">
         <table className="company-table">
           <thead><tr><th>Company name</th><th>Location</th><th>Career link</th><th>Status</th><th>Date</th><th>Notes</th><th><span className="sr-only">Edit</span></th></tr></thead>
